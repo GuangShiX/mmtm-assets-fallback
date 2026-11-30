@@ -2,35 +2,35 @@
   "schema_version": 2,
   "game": "MementoMori",
   "package_name": "jp.boi.mementomori.android",
-  "version": "5.2.0",
+  "version": "5.3.0",
   "ref": "main",
-  "archive_ref": "v5.2.0",
-  "generated_at": "2026-11-26T08:48:37.322080+00:00",
+  "archive_ref": "v5.3.0",
+  "generated_at": "2026-11-30T08:56:15.911928+00:00",
   "base_url": "https://raw.githubusercontent.com/GuangShiX/mmtm-assets-fallback/main",
   "cache_strategy": "stable-path-sha256",
-  "asset_count": 1726,
-  "total_bytes": 61458283,
+  "asset_count": 1733,
+  "total_bytes": 61613845,
   "category_counts": {
-    "characters": 290,
+    "characters": 291,
     "enemies": 60,
-    "equipment": 932,
+    "equipment": 938,
     "items": 262,
     "spheres": 64,
     "ui": 118
   },
   "generation_mode": "critical-package-plus-official-hot-update",
-  "asset_version": "780e56d97488ad8000f0254ac2ac6de029f8220c_2",
-  "master_version": "1795671002521",
-  "hot_update_asset_count": 87,
+  "asset_version": "52e9b1a1fecbc146dfe774c4a5bcdb7558e0cd12_2",
+  "master_version": "1796022664022",
+  "hot_update_asset_count": 94,
   "hot_update_category_counts": {
-    "characters": 27,
-    "equipment": 24,
+    "characters": 28,
+    "equipment": 30,
     "items": 15,
     "ui": 21
   },
-  "request_registry_sha256": "c3742db7863e45b04c4eae3fa80e4fcb1780ce34edae5e4ca9c38b08cd2a1df7",
+  "request_registry_sha256": "bf528896a44ebc21cef541eb3eb2656e437548fcbb6ad229404f0d668f322c91",
   "request_registry_status": "complete",
-  "requested_asset_count": 256,
+  "requested_asset_count": 257,
   "missing_requested_assets": [],
   "assets": [
     {
@@ -3261,7 +3261,7 @@
         "CharacterIcon/CHR_000154/CHR_000154_00_s"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000154/CHR_000154_00_s.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "characters",
@@ -3276,7 +3276,7 @@
         "CharacterIcon/CHR_000155/CHR_000155_00_s"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000155/CHR_000155_00_s.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "characters",
@@ -3291,7 +3291,7 @@
       "source_catalog_keys": [
         "CharacterIcon/CHR_000156/CHR_000156_00_s"
       ],
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "characters",
@@ -3306,7 +3306,21 @@
         "CharacterIcon/CHR_000157/CHR_000157_00_s"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000157/CHR_000157_00_s.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
+    },
+    {
+      "category": "characters",
+      "name": "CHR_000158_00_s.png",
+      "path": "assets/characters/CHR_000158_00_s.png",
+      "sha256": "9d2d6ed90a35ebc24fb1a9fccf9ec777ae1189b60c760dc046a97da371aea34e",
+      "size": 35873,
+      "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000158/CHR_000158_00_s.png",
+      "source_bundles": [
+        "0fe55772dc70673eb9e4685f4b91e61b.bundle"
+      ],
+      "source_catalog_keys": [
+        "CharacterIcon/CHR_000158/CHR_000158_00_s"
+      ]
     },
     {
       "category": "enemies",
@@ -14293,6 +14307,90 @@
       ]
     },
     {
+      "category": "equipment",
+      "name": "EQP_001047.png",
+      "path": "assets/equipment/EQP_001047.png",
+      "sha256": "5724e21d2cdc9c99a0d819df743d43b2f9b3e8b2c9f0c2deef33d3aa6f4d0ce1",
+      "size": 13775,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001047.png",
+      "source_bundles": [
+        "95f1d3f38e21ef28f0595e4a0de7008d.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001047"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001048.png",
+      "path": "assets/equipment/EQP_001048.png",
+      "sha256": "e0489a30986c19fb7f51430144592830dd2e82c12c1ef12c0aceb270b0e4804d",
+      "size": 16377,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001048.png",
+      "source_bundles": [
+        "85b654ee13e39d44f7b1e24b966a4b13.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001048"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001049.png",
+      "path": "assets/equipment/EQP_001049.png",
+      "sha256": "7e24e0b09c02e4007393d1219c784c1068d311dcb71a62fbcbb7e6a5a0d1fc61",
+      "size": 17426,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001049.png",
+      "source_bundles": [
+        "c277760d1814b07043995bba85687bef.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001049"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001050.png",
+      "path": "assets/equipment/EQP_001050.png",
+      "sha256": "83042fb01051e75884c14c249802012208a5b3fc93be97fedbe16f938db67160",
+      "size": 17839,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001050.png",
+      "source_bundles": [
+        "e1ddf099e8fa616dcc4f95d9674855a3.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001050"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001051.png",
+      "path": "assets/equipment/EQP_001051.png",
+      "sha256": "bfab23796354beead144222aad07acc19d5e5906869460dc199cdb5ab2e9ee9b",
+      "size": 24914,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001051.png",
+      "source_bundles": [
+        "94d0e647d41017ba43ee8345894bfa6a.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001051"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001052.png",
+      "path": "assets/equipment/EQP_001052.png",
+      "sha256": "52bbafd0b9c2ec89c9c4d3e378f20cbabd20d8f8ca648d10d230fd3c9d03ade9",
+      "size": 29358,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001052.png",
+      "source_bundles": [
+        "6e93615b7198196d81d126add2344c56.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001052"
+      ]
+    },
+    {
       "category": "items",
       "name": "Item_0001.png",
       "path": "assets/items/Item_0001.png",
@@ -18167,7 +18265,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_01"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_01.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18182,7 +18280,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_02"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_02.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18197,7 +18295,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_03"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_03.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18212,7 +18310,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_04"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_04.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18227,7 +18325,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_05"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_05.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18242,7 +18340,7 @@
         "UI/Exchange/TabIcon/TabIcon_000001"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000001.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18257,7 +18355,7 @@
         "UI/Exchange/TabIcon/TabIcon_000002"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000002.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18272,7 +18370,7 @@
         "UI/Exchange/TabIcon/TabIcon_000003"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000003.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18287,7 +18385,7 @@
         "UI/Exchange/TabIcon/TabIcon_000004"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000004.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18302,7 +18400,7 @@
         "UI/Exchange/TabIcon/TabIcon_000005"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000005.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18317,7 +18415,7 @@
         "UI/Exchange/TabIcon/TabIcon_000006"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000006.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18332,7 +18430,7 @@
         "UI/Exchange/TabIcon/TabIcon_000007"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000007.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18347,7 +18445,7 @@
         "UI/Exchange/TabIcon/TabIcon_000008"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000008.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18362,7 +18460,7 @@
         "UI/Exchange/TabIcon/TabIcon_000009"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000009.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18377,7 +18475,7 @@
         "UI/Exchange/TabIcon/TabIcon_000010"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000010.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18392,7 +18490,7 @@
         "UI/Exchange/TabIcon/TabIcon_000011"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000011.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18407,7 +18505,7 @@
         "UI/Exchange/TabIcon/TabIcon_000012"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000012.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18422,7 +18520,7 @@
         "UI/Exchange/TabIcon/TabIcon_000013"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000013.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18437,7 +18535,7 @@
         "UI/Exchange/TabIcon/TabIcon_000016"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000016.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
@@ -18452,13 +18550,13 @@
         "UI/Exchange/TabIcon/TabIcon_000043"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000043.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",
       "name": "TabIcon_000060.png",
       "path": "assets/ui/TabIcon_000060.png",
-      "preserved_from_version": "5.1.1",
+      "preserved_from_version": "5.2.0",
       "sha256": "7d2ac07c5d1170ddbdde36d454db9569ee36734413ca393533c8dc8f13cbf8f1",
       "size": 20824,
       "source_bundles": [
@@ -18482,7 +18580,7 @@
         "UI/Exchange/TabSpecial/TabSpecial_01"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabSpecial/TabSpecial_01.png",
-      "preserved_from_version": "5.1.1"
+      "preserved_from_version": "5.2.0"
     },
     {
       "category": "ui",

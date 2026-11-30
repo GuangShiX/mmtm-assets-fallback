@@ -1,0 +1,1421 @@
+{
+  "active_skills": [
+    {
+      "conditions": "True",
+      "id": 158001,
+      "initial_cooldown": 0,
+      "kind": "active",
+      "levels": [
+        {
+          "blessing_item_id": 0,
+          "character_level": 1,
+          "description_key": "[ActiveSkillDescription1580011]",
+          "descriptions": {
+            "ja-JP": "雪のように舞う蒼い光は、敵を閉じ込めるように降り注ぎ、抗う力さえ削っていく。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵3体に攻撃力×280%の魔法攻撃を行う。",
+            "zh-CN": "青色光华如雪花般飘落，囚禁敌人并逐渐削弱其反抗之力。姬璃使自己受到2次当前生命值×20%的自损伤害，随机对3名敌人造成攻击力×280%的魔法伤害。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 1,
+          "source_memo_ja": {
+            "label": "Lv1",
+            "text": "雪のように舞う蒼い光は、敵を閉じ込めるように降り注ぎ、抗う力さえ削っていく。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵3体に攻撃力×280%の魔法攻撃を行う。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 81,
+          "description_key": "[ActiveSkillDescription1580012]",
+          "descriptions": {
+            "ja-JP": "さらに魔法攻撃の前に4ターンの間対象の防御力を25%減少させる。オートバトル・ボスバトルで発動した場合、『防御力減少』が解除不可になる。無窮の塔で発動した場合、防御力の減少量が50%になる。",
+            "zh-CN": "发动攻击前使技能目标额外减少25%防御力，效果持续4回合。在自动战斗・挑战首领中的「防御力下降」效果无法被解除。在无穷之塔中的防御力降幅提升为50%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 2,
+          "source_memo_ja": {
+            "label": "Lv2",
+            "text": "さらに魔法攻撃の前に4ターンの間対象の防御力を25%減少させる。オートバトル・ボスバトルで発動した場合、『防御力減少』が解除不可になる。無窮の塔で発動した場合、防御力の減少量が50%になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 161,
+          "description_key": "[ActiveSkillDescription1580013]",
+          "descriptions": {
+            "ja-JP": "魔法攻撃のダメージが攻撃力×590%になる。",
+            "zh-CN": "造成的魔法伤害提升为攻击力×590%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 3,
+          "source_memo_ja": {
+            "label": "Lv3",
+            "text": "魔法攻撃のダメージが攻撃力×590%になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 161,
+          "description_key": "[ActiveSkillDescription1580014]",
+          "descriptions": {
+            "ja-JP": "蒼光のカヴェアを強化する。蒼光のカヴェアの対象がランダムな敵5体になる。",
+            "zh-CN": "强化青色光笼，技能目标增加为5名随机敌人。"
+          },
+          "equipment_rarity_flags": 128,
+          "order": 4,
+          "source_memo_ja": {
+            "label": "Ex1",
+            "text": "蒼光のカヴェアを強化する。蒼光のカヴェアの対象がランダムな敵5体になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 240,
+          "description_key": "[ActiveSkillDescription1580015]",
+          "descriptions": {
+            "ja-JP": "蒼光のカヴェアを強化する。魔法攻撃のダメージが攻撃力×650%になる。",
+            "zh-CN": "强化青色光笼，造成的魔法伤害提升为攻击力×650%。"
+          },
+          "equipment_rarity_flags": 512,
+          "order": 5,
+          "source_memo_ja": {
+            "label": "Ex3",
+            "text": "蒼光のカヴェアを強化する。魔法攻撃のダメージが攻撃力×650%になる。"
+          }
+        }
+      ],
+      "master_record": {
+        "ActiveSkillConditions": "True",
+        "ActiveSkillInfos": [
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 1,
+            "DescriptionKey": "[ActiveSkillDescription1580011]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 1,
+            "SubSetSkillIds": [
+              158001001,
+              158001001,
+              158001002
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 81,
+            "DescriptionKey": "[ActiveSkillDescription1580012]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 2,
+            "SubSetSkillIds": [
+              158001001,
+              158001001,
+              158001202
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 161,
+            "DescriptionKey": "[ActiveSkillDescription1580013]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 3,
+            "SubSetSkillIds": [
+              158001001,
+              158001001,
+              158001302
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 161,
+            "DescriptionKey": "[ActiveSkillDescription1580014]",
+            "EquipmentRarityFlags": 128,
+            "OrderNumber": 4,
+            "SubSetSkillIds": [
+              158001001,
+              158001001,
+              158001402
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 240,
+            "DescriptionKey": "[ActiveSkillDescription1580015]",
+            "EquipmentRarityFlags": 512,
+            "OrderNumber": 5,
+            "SubSetSkillIds": [
+              158001001,
+              158001001,
+              158001502
+            ]
+          }
+        ],
+        "Id": 158001,
+        "IsIgnore": null,
+        "Memo": "冬ティリ―SR:Lv1 雪のように舞う蒼い光は、敵を閉じ込めるように降り注ぎ、抗う力さえ削っていく。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵3体に攻撃力×280%の魔法攻撃を行う。/ Lv2 さらに魔法攻撃の前に4ターンの間対象の防御力を25%減少させる。オートバトル・ボスバトルで発動した場合、『防御力減少』が解除不可になる。無窮の塔で発動した場合、防御力の減少量が50%になる。/ Lv3 魔法攻撃のダメージが攻撃力×590%になる。/ Ex1 蒼光のカヴェアを強化する。蒼光のカヴェアの対象がランダムな敵5体になる。/ Ex3 蒼光のカヴェアを強化する。魔法攻撃のダメージが攻撃力×650%になる。",
+        "NameKey": "[ActiveSkillName158001]",
+        "RootActiveSkillId": 158001,
+        "SkillInitCoolTime": 0,
+        "SkillMaxCoolTime": 4
+      },
+      "max_cooldown": 4,
+      "name_key": "[ActiveSkillName158001]",
+      "names": {
+        "ja-JP": "蒼光のカヴェア",
+        "zh-CN": "青色光笼"
+      },
+      "source_memo_ja": "冬ティリ―SR:Lv1 雪のように舞う蒼い光は、敵を閉じ込めるように降り注ぎ、抗う力さえ削っていく。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵3体に攻撃力×280%の魔法攻撃を行う。/ Lv2 さらに魔法攻撃の前に4ターンの間対象の防御力を25%減少させる。オートバトル・ボスバトルで発動した場合、『防御力減少』が解除不可になる。無窮の塔で発動した場合、防御力の減少量が50%になる。/ Lv3 魔法攻撃のダメージが攻撃力×590%になる。/ Ex1 蒼光のカヴェアを強化する。蒼光のカヴェアの対象がランダムな敵5体になる。/ Ex3 蒼光のカヴェアを強化する。魔法攻撃のダメージが攻撃力×650%になる。",
+      "source_memo_sections_ja": [
+        {
+          "label": "Lv1",
+          "text": "雪のように舞う蒼い光は、敵を閉じ込めるように降り注ぎ、抗う力さえ削っていく。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵3体に攻撃力×280%の魔法攻撃を行う。"
+        },
+        {
+          "label": "Lv2",
+          "text": "さらに魔法攻撃の前に4ターンの間対象の防御力を25%減少させる。オートバトル・ボスバトルで発動した場合、『防御力減少』が解除不可になる。無窮の塔で発動した場合、防御力の減少量が50%になる。"
+        },
+        {
+          "label": "Lv3",
+          "text": "魔法攻撃のダメージが攻撃力×590%になる。"
+        },
+        {
+          "label": "Ex1",
+          "text": "蒼光のカヴェアを強化する。蒼光のカヴェアの対象がランダムな敵5体になる。"
+        },
+        {
+          "label": "Ex3",
+          "text": "蒼光のカヴェアを強化する。魔法攻撃のダメージが攻撃力×650%になる。"
+        }
+      ]
+    },
+    {
+      "conditions": "True",
+      "id": 158002,
+      "initial_cooldown": 0,
+      "kind": "active",
+      "levels": [
+        {
+          "blessing_item_id": 0,
+          "character_level": 11,
+          "description_key": "[ActiveSkillDescription1580021]",
+          "descriptions": {
+            "ja-JP": "「守りたい人がいるんです……！」その想いは、痛みを引き受ける覚悟へと変わり──青く冷たい光が、幾度も敵へと放たれる。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵に3回攻撃力×230%の魔法攻撃を行う。",
+            "zh-CN": "“我有想要守护的人……！”这份心意化作替他人承受伤痛的觉悟——冰冷的青蓝色光束，接连不断地射向敌人。姬璃使自己受到2次当前生命值×20%的自损伤害，随机对敌人进行3次攻击，每次造成攻击力×230%的魔法伤害。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 1,
+          "source_memo_ja": {
+            "label": "Lv1",
+            "text": "「守りたい人がいるんです……！」その想いは、痛みを引き受ける覚悟へと変わり──青く冷たい光が、幾度も敵へと放たれる。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵に3回攻撃力×230%の魔法攻撃を行う。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 21,
+          "description_key": "[ActiveSkillDescription1580022]",
+          "descriptions": {
+            "ja-JP": "魔法攻撃の回数が5回になる。",
+            "zh-CN": "攻击次数增加为5次。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 2,
+          "source_memo_ja": {
+            "label": "Lv2",
+            "text": "魔法攻撃の回数が5回になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 101,
+          "description_key": "[ActiveSkillDescription1580023]",
+          "descriptions": {
+            "ja-JP": "魔法攻撃のダメージが攻撃力×440%になる。",
+            "zh-CN": "造成的魔法伤害提升为攻击力×440%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 3,
+          "source_memo_ja": {
+            "label": "Lv3",
+            "text": "魔法攻撃のダメージが攻撃力×440%になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 181,
+          "description_key": "[ActiveSkillDescription1580024]",
+          "descriptions": {
+            "ja-JP": "さらに魔法攻撃の前に冬麗を飛ぶ渡り鳥で付与した『シールド』を自身が付帯している場合、魔法攻撃のダメージが攻撃力×880%になる。",
+            "zh-CN": "发动攻击前，如果姬璃身上附带冬晴飞鸟附加的「护盾」，造成的魔法伤害提升为攻击力×880%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 4,
+          "source_memo_ja": {
+            "label": "Lv4",
+            "text": "さらに魔法攻撃の前に自身がスキル4で付与した『シールド』を自身が付帯している場合、魔法攻撃のダメージが攻撃力×880%になる。"
+          }
+        }
+      ],
+      "master_record": {
+        "ActiveSkillConditions": "True",
+        "ActiveSkillInfos": [
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 11,
+            "DescriptionKey": "[ActiveSkillDescription1580021]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 1,
+            "SubSetSkillIds": [
+              158002001,
+              158002001,
+              158002002,
+              158002003,
+              158002003
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 21,
+            "DescriptionKey": "[ActiveSkillDescription1580022]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 2,
+            "SubSetSkillIds": [
+              158002001,
+              158002001,
+              158002202,
+              158002203,
+              158002203,
+              158002203,
+              158002203
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 101,
+            "DescriptionKey": "[ActiveSkillDescription1580023]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 3,
+            "SubSetSkillIds": [
+              158002001,
+              158002001,
+              158002302,
+              158002303,
+              158002303,
+              158002303,
+              158002303
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 181,
+            "DescriptionKey": "[ActiveSkillDescription1580024]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 4,
+            "SubSetSkillIds": [
+              158002001,
+              158002001,
+              158002402,
+              158002403,
+              158002403,
+              158002403,
+              158002403
+            ]
+          }
+        ],
+        "Id": 158002,
+        "IsIgnore": null,
+        "Memo": "冬ティリ―SR:Lv1 「守りたい人がいるんです……！」その想いは、痛みを引き受ける覚悟へと変わり──青く冷たい光が、幾度も敵へと放たれる。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵に3回攻撃力×230%の魔法攻撃を行う。/ Lv2 魔法攻撃の回数が5回になる。/ Lv3 魔法攻撃のダメージが攻撃力×440%になる。/ Lv4 さらに魔法攻撃の前に自身がスキル4で付与した『シールド』を自身が付帯している場合、魔法攻撃のダメージが攻撃力×880%になる。",
+        "NameKey": "[ActiveSkillName158002]",
+        "RootActiveSkillId": 158002,
+        "SkillInitCoolTime": 0,
+        "SkillMaxCoolTime": 4
+      },
+      "max_cooldown": 4,
+      "name_key": "[ActiveSkillName158002]",
+      "names": {
+        "ja-JP": "カエルラの氷閃",
+        "zh-CN": "青蓝色冰闪"
+      },
+      "source_memo_ja": "冬ティリ―SR:Lv1 「守りたい人がいるんです……！」その想いは、痛みを引き受ける覚悟へと変わり──青く冷たい光が、幾度も敵へと放たれる。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵に3回攻撃力×230%の魔法攻撃を行う。/ Lv2 魔法攻撃の回数が5回になる。/ Lv3 魔法攻撃のダメージが攻撃力×440%になる。/ Lv4 さらに魔法攻撃の前に自身がスキル4で付与した『シールド』を自身が付帯している場合、魔法攻撃のダメージが攻撃力×880%になる。",
+      "source_memo_sections_ja": [
+        {
+          "label": "Lv1",
+          "text": "「守りたい人がいるんです……！」その想いは、痛みを引き受ける覚悟へと変わり──青く冷たい光が、幾度も敵へと放たれる。自身に2回自身の現在HP×20%の自傷ダメージを与え、ランダムな敵に3回攻撃力×230%の魔法攻撃を行う。"
+        },
+        {
+          "label": "Lv2",
+          "text": "魔法攻撃の回数が5回になる。"
+        },
+        {
+          "label": "Lv3",
+          "text": "魔法攻撃のダメージが攻撃力×440%になる。"
+        },
+        {
+          "label": "Lv4",
+          "text": "さらに魔法攻撃の前に自身がスキル4で付与した『シールド』を自身が付帯している場合、魔法攻撃のダメージが攻撃力×880%になる。"
+        }
+      ]
+    }
+  ],
+  "arcanas": [
+    {
+      "end_time_jst": "2100-01-01 00:00:00",
+      "id": 105,
+      "levels": [
+        {
+          "character_rarity_bonus": 0,
+          "character_rarity_flags": 8,
+          "effects": [
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "DebuffResist",
+              "parameter_type": 16,
+              "raw_value": 100.0,
+              "value_text": "+1%"
+            }
+          ],
+          "level": 1,
+          "master_record": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+              {
+                "BattleParameterType": 16,
+                "ChangeParameterType": 2,
+                "Value": 100.0
+              }
+            ],
+            "CharacterRarityBonus": 0,
+            "CharacterRarityFlags": 8,
+            "CollectionId": 105,
+            "CollectionLevel": 1,
+            "Id": 10501,
+            "IsIgnore": null,
+            "MaxLevelIncreaseValue": 0,
+            "Memo": "アクルックスの幸福(冬ティリー,？)"
+          },
+          "max_level_increase": 0
+        },
+        {
+          "character_rarity_bonus": 0,
+          "character_rarity_flags": 128,
+          "effects": [
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "DebuffResist",
+              "parameter_type": 16,
+              "raw_value": 150.0,
+              "value_text": "+1.5%"
+            },
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "Defense",
+              "parameter_type": 13,
+              "raw_value": 100.0,
+              "value_text": "+1%"
+            }
+          ],
+          "level": 2,
+          "master_record": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+              {
+                "BattleParameterType": 16,
+                "ChangeParameterType": 2,
+                "Value": 150.0
+              },
+              {
+                "BattleParameterType": 13,
+                "ChangeParameterType": 2,
+                "Value": 100.0
+              }
+            ],
+            "CharacterRarityBonus": 0,
+            "CharacterRarityFlags": 128,
+            "CollectionId": 105,
+            "CollectionLevel": 2,
+            "Id": 10502,
+            "IsIgnore": null,
+            "MaxLevelIncreaseValue": 0,
+            "Memo": "アクルックスの幸福(冬ティリー,？)"
+          },
+          "max_level_increase": 0
+        },
+        {
+          "character_rarity_bonus": 0,
+          "character_rarity_flags": 512,
+          "effects": [
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "DebuffResist",
+              "parameter_type": 16,
+              "raw_value": 150.0,
+              "value_text": "+1.5%"
+            },
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "Defense",
+              "parameter_type": 13,
+              "raw_value": 100.0,
+              "value_text": "+1%"
+            }
+          ],
+          "level": 3,
+          "master_record": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+              {
+                "BattleParameterType": 16,
+                "ChangeParameterType": 2,
+                "Value": 150.0
+              },
+              {
+                "BattleParameterType": 13,
+                "ChangeParameterType": 2,
+                "Value": 100.0
+              }
+            ],
+            "CharacterRarityBonus": 0,
+            "CharacterRarityFlags": 512,
+            "CollectionId": 105,
+            "CollectionLevel": 3,
+            "Id": 10503,
+            "IsIgnore": null,
+            "MaxLevelIncreaseValue": 0,
+            "Memo": "アクルックスの幸福(冬ティリー,？)"
+          },
+          "max_level_increase": 0
+        },
+        {
+          "character_rarity_bonus": 1,
+          "character_rarity_flags": 16384,
+          "effects": [
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "DebuffResist",
+              "parameter_type": 16,
+              "raw_value": 150.0,
+              "value_text": "+1.5%"
+            },
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "Defense",
+              "parameter_type": 13,
+              "raw_value": 100.0,
+              "value_text": "+1%"
+            }
+          ],
+          "level": 4,
+          "master_record": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+              {
+                "BattleParameterType": 16,
+                "ChangeParameterType": 2,
+                "Value": 150.0
+              },
+              {
+                "BattleParameterType": 13,
+                "ChangeParameterType": 2,
+                "Value": 100.0
+              }
+            ],
+            "CharacterRarityBonus": 1,
+            "CharacterRarityFlags": 16384,
+            "CollectionId": 105,
+            "CollectionLevel": 4,
+            "Id": 10504,
+            "IsIgnore": null,
+            "MaxLevelIncreaseValue": 0,
+            "Memo": "アクルックスの幸福(冬ティリー,？)"
+          },
+          "max_level_increase": 0
+        },
+        {
+          "character_rarity_bonus": 1,
+          "character_rarity_flags": 32768,
+          "effects": [
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "DebuffResist",
+              "parameter_type": 16,
+              "raw_value": 160.0,
+              "value_text": "+1.6%"
+            },
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "Defense",
+              "parameter_type": 13,
+              "raw_value": 110.0,
+              "value_text": "+1.1%"
+            }
+          ],
+          "level": 5,
+          "master_record": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+              {
+                "BattleParameterType": 16,
+                "ChangeParameterType": 2,
+                "Value": 160.0
+              },
+              {
+                "BattleParameterType": 13,
+                "ChangeParameterType": 2,
+                "Value": 110.0
+              }
+            ],
+            "CharacterRarityBonus": 1,
+            "CharacterRarityFlags": 32768,
+            "CollectionId": 105,
+            "CollectionLevel": 5,
+            "Id": 10505,
+            "IsIgnore": null,
+            "MaxLevelIncreaseValue": 0,
+            "Memo": "アクルックスの幸福(冬ティリー,？)"
+          },
+          "max_level_increase": 0
+        },
+        {
+          "character_rarity_bonus": 1,
+          "character_rarity_flags": 65536,
+          "effects": [
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "DebuffResist",
+              "parameter_type": 16,
+              "raw_value": 170.0,
+              "value_text": "+1.7%"
+            },
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "Defense",
+              "parameter_type": 13,
+              "raw_value": 120.0,
+              "value_text": "+1.2%"
+            }
+          ],
+          "level": 6,
+          "master_record": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+              {
+                "BattleParameterType": 16,
+                "ChangeParameterType": 2,
+                "Value": 170.0
+              },
+              {
+                "BattleParameterType": 13,
+                "ChangeParameterType": 2,
+                "Value": 120.0
+              }
+            ],
+            "CharacterRarityBonus": 1,
+            "CharacterRarityFlags": 65536,
+            "CollectionId": 105,
+            "CollectionLevel": 6,
+            "Id": 10506,
+            "IsIgnore": null,
+            "MaxLevelIncreaseValue": 0,
+            "Memo": "アクルックスの幸福(冬ティリー,？)"
+          },
+          "max_level_increase": 0
+        },
+        {
+          "character_rarity_bonus": 1,
+          "character_rarity_flags": 131072,
+          "effects": [
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "DebuffResist",
+              "parameter_type": 16,
+              "raw_value": 180.0,
+              "value_text": "+1.8%"
+            },
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "Defense",
+              "parameter_type": 13,
+              "raw_value": 130.0,
+              "value_text": "+1.3%"
+            }
+          ],
+          "level": 7,
+          "master_record": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+              {
+                "BattleParameterType": 16,
+                "ChangeParameterType": 2,
+                "Value": 180.0
+              },
+              {
+                "BattleParameterType": 13,
+                "ChangeParameterType": 2,
+                "Value": 130.0
+              }
+            ],
+            "CharacterRarityBonus": 1,
+            "CharacterRarityFlags": 131072,
+            "CollectionId": 105,
+            "CollectionLevel": 7,
+            "Id": 10507,
+            "IsIgnore": null,
+            "MaxLevelIncreaseValue": 0,
+            "Memo": "アクルックスの幸福(冬ティリー,？)"
+          },
+          "max_level_increase": 0
+        },
+        {
+          "character_rarity_bonus": 1,
+          "character_rarity_flags": 262144,
+          "effects": [
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "DebuffResist",
+              "parameter_type": 16,
+              "raw_value": 190.0,
+              "value_text": "+1.9%"
+            },
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "Defense",
+              "parameter_type": 13,
+              "raw_value": 140.0,
+              "value_text": "+1.4%"
+            }
+          ],
+          "level": 8,
+          "master_record": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+              {
+                "BattleParameterType": 16,
+                "ChangeParameterType": 2,
+                "Value": 190.0
+              },
+              {
+                "BattleParameterType": 13,
+                "ChangeParameterType": 2,
+                "Value": 140.0
+              }
+            ],
+            "CharacterRarityBonus": 1,
+            "CharacterRarityFlags": 262144,
+            "CollectionId": 105,
+            "CollectionLevel": 8,
+            "Id": 10508,
+            "IsIgnore": null,
+            "MaxLevelIncreaseValue": 0,
+            "Memo": "アクルックスの幸福(冬ティリー,？)"
+          },
+          "max_level_increase": 0
+        },
+        {
+          "character_rarity_bonus": 1,
+          "character_rarity_flags": 524288,
+          "effects": [
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "DebuffResist",
+              "parameter_type": 16,
+              "raw_value": 200.0,
+              "value_text": "+2%"
+            },
+            {
+              "change_parameter_type": 2,
+              "kind": "battle",
+              "parameter_code": "Defense",
+              "parameter_type": 13,
+              "raw_value": 150.0,
+              "value_text": "+1.5%"
+            }
+          ],
+          "level": 9,
+          "master_record": {
+            "BaseParameterChangeInfos": null,
+            "BattleParameterChangeInfos": [
+              {
+                "BattleParameterType": 16,
+                "ChangeParameterType": 2,
+                "Value": 200.0
+              },
+              {
+                "BattleParameterType": 13,
+                "ChangeParameterType": 2,
+                "Value": 150.0
+              }
+            ],
+            "CharacterRarityBonus": 1,
+            "CharacterRarityFlags": 524288,
+            "CollectionId": 105,
+            "CollectionLevel": 9,
+            "Id": 10509,
+            "IsIgnore": null,
+            "MaxLevelIncreaseValue": 0,
+            "Memo": "アクルックスの幸福(冬ティリー,？)"
+          },
+          "max_level_increase": 0
+        }
+      ],
+      "master_record": {
+        "EndTimeFixJST": "2100-01-01 00:00:00",
+        "Id": 105,
+        "IsIgnore": null,
+        "Memo": "アクルックスの幸福(冬ティリー,？)",
+        "NameKey": "[CharacterCollectionName105]",
+        "RequiredCharacterIds": [
+          158,
+          0
+        ],
+        "RequiredPartyLv": 0,
+        "StartTimeFixJST": "2026-11-30 00:00:00"
+      },
+      "name_key": "[CharacterCollectionName105]",
+      "names": {
+        "ja-JP": "アクルックスの幸福",
+        "zh-CN": "十字架二的幸福"
+      },
+      "required_character_ids": [
+        158,
+        0
+      ],
+      "required_characters": [
+        {
+          "id": 158,
+          "names": {
+            "ja-JP": "ティリー",
+            "zh-CN": "姬璃"
+          }
+        },
+        {
+          "id": 0,
+          "names": {
+            "ja-JP": null,
+            "zh-CN": null
+          }
+        }
+      ],
+      "required_party_level": 0,
+      "start_time_jst": "2026-11-30 00:00:00"
+    }
+  ],
+  "character": {
+    "character_type": 2,
+    "element_type": 2,
+    "end_time_jst": "2100-12-31 23:59:59",
+    "id": 158,
+    "job_flags": 4,
+    "master_record": {
+      "ActiveSkillIds": [
+        158001,
+        158002
+      ],
+      "BaseParameterCoefficient": {
+        "Energy": 82,
+        "Health": 64,
+        "Intelligence": 97,
+        "Muscle": 84
+      },
+      "BaseParameterGrossCoefficient": 327,
+      "CharacterType": 2,
+      "ElementType": 2,
+      "EndTimeFixJST": "2100-12-31 23:59:59",
+      "Id": 158,
+      "InitialBattleParameter": {
+        "AttackPower": -2,
+        "Avoidance": 1,
+        "Critical": 0,
+        "CriticalDamageEnhance": 0,
+        "CriticalResist": 0,
+        "DamageEnhance": 0,
+        "DamageReflect": 0,
+        "DebuffHit": 0,
+        "DebuffResist": 0,
+        "Defense": 10,
+        "DefensePenetration": 0,
+        "HP": -3,
+        "Hit": 0,
+        "HpDrain": 0,
+        "MagicCriticalDamageRelax": 0,
+        "MagicDamageRelax": 4,
+        "PhysicalCriticalDamageRelax": 0,
+        "PhysicalDamageRelax": 0,
+        "Speed": 3414
+      },
+      "IsIgnore": null,
+      "ItemRarityFlags": 64,
+      "JobFlags": 4,
+      "Memo": "冬ティリー",
+      "Name2Key": "[CharacterSubName158]",
+      "NameKey": "[CharacterName158]",
+      "NormalSkillId": 102,
+      "PassiveSkillIds": [
+        158003,
+        158004
+      ],
+      "RarityFlags": 8,
+      "RequireFragmentCount": 60,
+      "StartTimeFixJST": "2026-11-30 15:00:00"
+    },
+    "memo": "冬ティリー",
+    "name_key": "[CharacterName158]",
+    "names": {
+      "ja-JP": "ティリー",
+      "zh-CN": "姬璃"
+    },
+    "speed": 3414,
+    "start_time_jst": "2026-11-30 15:00:00",
+    "subtitle_key": "[CharacterSubName158]",
+    "subtitles": {
+      "ja-JP": "冬麗の渡り鳥",
+      "zh-CN": "冬晴候鸟"
+    }
+  },
+  "exclusive_weapon": {
+    "equipment_id": 1581130240,
+    "exclusive_effect_id": 750,
+    "icon_id": 1052,
+    "master_records": {
+      "equipment": {
+        "AdditionalParameterTotal": 232692,
+        "AfterLevelEvolutionEquipmentId": 1581130250,
+        "AfterRarityEvolutionEquipmentId": 0,
+        "BattleParameterChangeInfo": {
+          "BattleParameterType": 2,
+          "ChangeParameterType": 1,
+          "Value": 185740.0
+        },
+        "Category": 3,
+        "CompositeId": 157,
+        "EquipmentEvolutionId": 167,
+        "EquipmentExclusiveSkillDescriptionId": 125,
+        "EquipmentForgeId": 0,
+        "EquipmentLv": 240,
+        "EquipmentSetId": 14,
+        "EquippedJobFlags": 4,
+        "ExclusiveEffectId": 750,
+        "GoldRequiredToOpeningFirstSphereSlot": 34330,
+        "GoldRequiredToTraining": 34200,
+        "IconId": 1052,
+        "Id": 1581130240,
+        "IsIgnore": null,
+        "Memo": "冬ティリーLR240_書",
+        "NameKey": "[EquipmentName1047]",
+        "PerformancePoint": 953210,
+        "QualityLv": 4,
+        "RarityFlags": 512,
+        "SlotType": 1
+      },
+      "exclusive_effect": {
+        "BaseParameterChangeInfoList": null,
+        "BattleParameterChangeInfoList": [
+          {
+            "BattleParameterType": 2,
+            "ChangeParameterType": 2,
+            "Value": 1800.0
+          },
+          {
+            "BattleParameterType": 13,
+            "ChangeParameterType": 2,
+            "Value": 500.0
+          },
+          {
+            "BattleParameterType": 7,
+            "ChangeParameterType": 2,
+            "Value": 1000.0
+          }
+        ],
+        "CharacterId": 158,
+        "Id": 750,
+        "IsIgnore": null,
+        "Memo": "冬ティリーLR"
+      },
+      "skill_description": {
+        "Description1Key": "[EquipmentExclusiveSkill158Description1]",
+        "Description2Key": "[EquipmentExclusiveSkill158Description2]",
+        "Description3Key": "[EquipmentExclusiveSkill158Description3]",
+        "Id": 125,
+        "IsIgnore": null,
+        "Memo": "冬ティリー魔導書"
+      }
+    },
+    "name_key": "[EquipmentName1047]",
+    "names": {
+      "ja-JP": "冬麗のラクリモーサ",
+      "zh-CN": "流泪之日・冬晴"
+    },
+    "passive_effects": [
+      {
+        "change_parameter_type": 2,
+        "kind": "battle",
+        "parameter_code": "AttackPower",
+        "parameter_type": 2,
+        "raw_value": 1800.0,
+        "value_text": "+18%"
+      },
+      {
+        "change_parameter_type": 2,
+        "kind": "battle",
+        "parameter_code": "Defense",
+        "parameter_type": 13,
+        "raw_value": 500.0,
+        "value_text": "+5%"
+      },
+      {
+        "change_parameter_type": 2,
+        "kind": "battle",
+        "parameter_code": "Critical",
+        "parameter_type": 7,
+        "raw_value": 1000.0,
+        "value_text": "+10%"
+      }
+    ],
+    "rarity_flags": 512,
+    "skill_effects": [
+      {
+        "description_key": "[EquipmentExclusiveSkill158Description1]",
+        "descriptions": {
+          "ja-JP": "蒼光のカヴェアを強化する。蒼光のカヴェアの対象がランダムな敵5体になる。",
+          "zh-CN": "强化青色光笼，技能目标增加为5名随机敌人。"
+        },
+        "equipment_rarity_flags": 128,
+        "order": 1
+      },
+      {
+        "description_key": "[EquipmentExclusiveSkill158Description2]",
+        "descriptions": {
+          "ja-JP": "冬麗を飛ぶ渡り鳥を強化する。『シールド』を付与する対象が自身と自身に隣接する味方2体になる。",
+          "zh-CN": "强化冬晴飞鸟，「护盾」的附加目标增加为姬璃与附近的2名友军。"
+        },
+        "equipment_rarity_flags": 256,
+        "order": 2
+      },
+      {
+        "description_key": "[EquipmentExclusiveSkill158Description3]",
+        "descriptions": {
+          "ja-JP": "蒼光のカヴェアを強化する。魔法攻撃のダメージが攻撃力×650%になる。",
+          "zh-CN": "强化青色光笼，造成的魔法伤害提升为攻击力×650%。"
+        },
+        "equipment_rarity_flags": 512,
+        "order": 3
+      }
+    ]
+  },
+  "game": "MementoMori",
+  "localization_complete": true,
+  "missing_localization_keys": [],
+  "passive_skills": [
+    {
+      "id": 158003,
+      "kind": "passive",
+      "levels": [
+        {
+          "blessing_item_id": 0,
+          "character_level": 41,
+          "description_key": "[PassiveSkillDescription1580031]",
+          "descriptions": {
+            "ja-JP": "冬の夜、少女はひと目ずつ祈りを編み込んでいく。凍えることを選ぶあの人が、ほんの僅か、ほんのひとときでもいいから、寒さを和らげられますように、と。バトル開始時、4ターンの間自身と自身に隣接する味方2体の攻撃力を付与者の攻撃力×20%増加させる（解除不可）。",
+            "zh-CN": "冬夜里，女孩将关心一针一线织进礼物——哪怕只有片刻也好，但愿能为甘愿挨冷受冻的那个人抵挡些许寒意。战斗开始时，姬璃使自己与附近的2名友军增加攻击力，增幅为姬璃攻击力×20%，效果持续4回合（无法被解除）。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 1,
+          "source_memo_ja": {
+            "label": "Lv1",
+            "text": "冬の夜、少女はひと目ずつ祈りを編み込んでいく。凍えることを選ぶあの人が、ほんの僅か、ほんのひとときでもいいから、寒さを和らげられますように、と。バトル開始時、4ターンの間自身と自身に隣接する味方2体の攻撃力を付与者の攻撃力×20%増加させる（解除不可）。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 121,
+          "description_key": "[PassiveSkillDescription1580032]",
+          "descriptions": {
+            "ja-JP": "バトル開始時、さらに4ターンの間自身と自身に隣接する味方2体の命中率と防御力をそれぞれ50%増加させる（解除不可）。",
+            "zh-CN": "战斗开始时，姬璃使自己与附近的2名友军额外增加50%命中率与防御力，效果持续4回合（无法被解除）。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 2,
+          "source_memo_ja": {
+            "label": "Lv2",
+            "text": "バトル開始時、さらに4ターンの間自身と自身に隣接する味方2体の命中率と防御力をそれぞれ50%増加させる（解除不可）。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 201,
+          "description_key": "[PassiveSkillDescription1580033]",
+          "descriptions": {
+            "ja-JP": "攻撃力の増加量が付与者の攻撃力×50%になる。",
+            "zh-CN": "攻击力增幅提升为姬璃攻击力×50%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 3,
+          "source_memo_ja": {
+            "label": "Lv3",
+            "text": "攻撃力の増加量が付与者の攻撃力×50%になる。"
+          }
+        }
+      ],
+      "master_record": {
+        "Id": 158003,
+        "IsIgnore": null,
+        "Memo": "冬ティリ―SR:Lv1 冬の夜、少女はひと目ずつ祈りを編み込んでいく。凍えることを選ぶあの人が、ほんの僅か、ほんのひとときでもいいから、寒さを和らげられますように、と。バトル開始時、4ターンの間自身と自身に隣接する味方2体の攻撃力を付与者の攻撃力×20%増加させる（解除不可）。/ Lv2 バトル開始時、さらに4ターンの間自身と自身に隣接する味方2体の命中率と防御力をそれぞれ50%増加させる（解除不可）。/ Lv3 攻撃力の増加量が付与者の攻撃力×50%になる。",
+        "NameKey": "[PassiveSkillName158003]",
+        "PassiveSkillInfos": [
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 41,
+            "DescriptionKey": "[PassiveSkillDescription1580031]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 1,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 158003001
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 158003002
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 121,
+            "DescriptionKey": "[PassiveSkillDescription1580032]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 2,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 158003201
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 158003202
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 201,
+            "DescriptionKey": "[PassiveSkillDescription1580033]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 3,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 158003301
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 158003302
+              }
+            ]
+          }
+        ]
+      },
+      "name_key": "[PassiveSkillName158003]",
+      "names": {
+        "ja-JP": "夜に編む祈り",
+        "zh-CN": "夜织祈福"
+      },
+      "source_memo_ja": "冬ティリ―SR:Lv1 冬の夜、少女はひと目ずつ祈りを編み込んでいく。凍えることを選ぶあの人が、ほんの僅か、ほんのひとときでもいいから、寒さを和らげられますように、と。バトル開始時、4ターンの間自身と自身に隣接する味方2体の攻撃力を付与者の攻撃力×20%増加させる（解除不可）。/ Lv2 バトル開始時、さらに4ターンの間自身と自身に隣接する味方2体の命中率と防御力をそれぞれ50%増加させる（解除不可）。/ Lv3 攻撃力の増加量が付与者の攻撃力×50%になる。",
+      "source_memo_sections_ja": [
+        {
+          "label": "Lv1",
+          "text": "冬の夜、少女はひと目ずつ祈りを編み込んでいく。凍えることを選ぶあの人が、ほんの僅か、ほんのひとときでもいいから、寒さを和らげられますように、と。バトル開始時、4ターンの間自身と自身に隣接する味方2体の攻撃力を付与者の攻撃力×20%増加させる（解除不可）。"
+        },
+        {
+          "label": "Lv2",
+          "text": "バトル開始時、さらに4ターンの間自身と自身に隣接する味方2体の命中率と防御力をそれぞれ50%増加させる（解除不可）。"
+        },
+        {
+          "label": "Lv3",
+          "text": "攻撃力の増加量が付与者の攻撃力×50%になる。"
+        }
+      ]
+    },
+    {
+      "id": 158004,
+      "kind": "passive",
+      "levels": [
+        {
+          "blessing_item_id": 0,
+          "character_level": 61,
+          "description_key": "[PassiveSkillDescription1580041]",
+          "descriptions": {
+            "ja-JP": "麗らかな冬を知る鳥は、夜明け前の空に留まるもう一羽の側に寄り添い続ける。いつか共に飛び立てる日が来るまで──1ターン目の自身の行動終了時、4ターンの間自身と自身に隣接する味方1体に、バトル中に自身と味方が受けた自傷ダメージによる総被ダメージ×40%の『シールド』を付与する（『シールド』の大きさは最大で付与者の攻撃力×300%まで）（解除不可）。",
+            "zh-CN": "知晓晴冬之美的青鸟，伴着另一只鸟儿栖息于黎明前的冬夜，静静等待一同振翅启程的那一天——第1回合行动结束时，姬璃使自己与附近的1名友军获得「护盾」，「护盾」值为姬璃与友军在战斗中承受的自损伤害总量×40%（「护盾」值上限为姬璃攻击力×300%），效果持续4回合（无法被解除）。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 1,
+          "source_memo_ja": {
+            "label": "Lv1",
+            "text": "麗らかな冬を知る鳥は、夜明け前の空に留まるもう一羽の側に寄り添い続ける。いつか共に飛び立てる日が来るまで──1ターン目の自身の行動終了時、4ターンの間自身と自身に隣接する味方1体に、バトル中に自身と味方が受けた自傷ダメージによる総被ダメージ×40%の『シールド』を付与する（『シールド』の大きさは最大で付与者の攻撃力×300%まで）（解除不可）。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 141,
+          "description_key": "[PassiveSkillDescription1580042]",
+          "descriptions": {
+            "ja-JP": "さらにオートバトル・ボスバトル・無窮の塔で発動した場合、『シールド』を付与する効果が5ターン目の自身の行動終了時にも発動するようになる。",
+            "zh-CN": "在自动战斗・挑战首领・无穷之塔中，「护盾」附加效果的触发条件增加为第1、5回合行动结束时。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 2,
+          "source_memo_ja": {
+            "label": "Lv2",
+            "text": "さらにオートバトル・ボスバトル・無窮の塔で発動した場合、『シールド』を付与する効果が5ターン目の自身の行動終了時にも発動するようになる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 221,
+          "description_key": "[PassiveSkillDescription1580043]",
+          "descriptions": {
+            "ja-JP": "さらにバトル開始時自身に1層の『多重バリア』を付与する（解除不可）。自身の最大HP×20%以上のダメージを受けると、バリアを1層消費してそのダメージを無効化する。",
+            "zh-CN": "战斗开始时，姬璃额外获得1层「多重屏障」（无法被解除）。当姬璃受到最大生命值×20%以上的伤害时，消耗1层屏障来抵消该伤害。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 3,
+          "source_memo_ja": {
+            "label": "Lv3",
+            "text": "さらにバトル開始時自身に1層の『多重バリア』を付与する（解除不可）。自身の最大HP×20%以上のダメージを受けると、バリアを1層消費してそのダメージを無効化する。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 240,
+          "description_key": "[PassiveSkillDescription1580044]",
+          "descriptions": {
+            "ja-JP": "冬麗を飛ぶ渡り鳥を強化する。『シールド』を付与する対象が自身と自身に隣接する味方2体になる。",
+            "zh-CN": "强化冬晴飞鸟，「护盾」的附加目标增加为姬璃与附近的2名友军。"
+          },
+          "equipment_rarity_flags": 256,
+          "order": 4,
+          "source_memo_ja": {
+            "label": "Ex2",
+            "text": "冬麗を飛ぶ渡り鳥を強化する。『シールド』を付与する対象が自身と自身に隣接する味方2体になる。"
+          }
+        }
+      ],
+      "master_record": {
+        "Id": 158004,
+        "IsIgnore": null,
+        "Memo": "冬ティリ―SR:Lv1 麗らかな冬を知る鳥は、夜明け前の空に留まるもう一羽の側に寄り添い続ける。いつか共に飛び立てる日が来るまで──1ターン目の自身の行動終了時、4ターンの間自身と自身に隣接する味方1体に、バトル中に自身と味方が受けた自傷ダメージによる総被ダメージ×40%の『シールド』を付与する（『シールド』の大きさは最大で付与者の攻撃力×300%まで）（解除不可）。/ Lv2 さらにオートバトル・ボスバトル・無窮の塔で発動した場合、『シールド』を付与する効果が5ターン目の自身の行動終了時にも発動するようになる。/ Lv3 さらにバトル開始時自身に1層の『多重バリア』を付与する（解除不可）。自身の最大HP×20%以上のダメージを受けると、バリアを1層消費してそのダメージを無効化する。/ Ex2 冬麗を飛ぶ渡り鳥を強化する。『シールド』を付与する対象が自身と自身に隣接する味方2体になる。",
+        "NameKey": "[PassiveSkillName158004]",
+        "PassiveSkillInfos": [
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 61,
+            "DescriptionKey": "[PassiveSkillDescription1580041]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 1,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 33,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 0,
+                "SubSetSkillId": 158004001
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 33,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 0,
+                "SubSetSkillId": 158004002
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 141,
+            "DescriptionKey": "[PassiveSkillDescription1580042]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 2,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 33,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 0,
+                "SubSetSkillId": 158004201
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 33,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 0,
+                "SubSetSkillId": 158004202
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 221,
+            "DescriptionKey": "[PassiveSkillDescription1580043]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 3,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 33,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 0,
+                "SubSetSkillId": 158004201
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 33,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 0,
+                "SubSetSkillId": 158004202
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 158004303
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 240,
+            "DescriptionKey": "[PassiveSkillDescription1580044]",
+            "EquipmentRarityFlags": 256,
+            "OrderNumber": 4,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 33,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 0,
+                "SubSetSkillId": 158004201
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 33,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 0,
+                "SubSetSkillId": 158004402
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 158004303
+              }
+            ]
+          }
+        ]
+      },
+      "name_key": "[PassiveSkillName158004]",
+      "names": {
+        "ja-JP": "冬麗を飛ぶ渡り鳥",
+        "zh-CN": "冬晴飞鸟"
+      },
+      "source_memo_ja": "冬ティリ―SR:Lv1 麗らかな冬を知る鳥は、夜明け前の空に留まるもう一羽の側に寄り添い続ける。いつか共に飛び立てる日が来るまで──1ターン目の自身の行動終了時、4ターンの間自身と自身に隣接する味方1体に、バトル中に自身と味方が受けた自傷ダメージによる総被ダメージ×40%の『シールド』を付与する（『シールド』の大きさは最大で付与者の攻撃力×300%まで）（解除不可）。/ Lv2 さらにオートバトル・ボスバトル・無窮の塔で発動した場合、『シールド』を付与する効果が5ターン目の自身の行動終了時にも発動するようになる。/ Lv3 さらにバトル開始時自身に1層の『多重バリア』を付与する（解除不可）。自身の最大HP×20%以上のダメージを受けると、バリアを1層消費してそのダメージを無効化する。/ Ex2 冬麗を飛ぶ渡り鳥を強化する。『シールド』を付与する対象が自身と自身に隣接する味方2体になる。",
+      "source_memo_sections_ja": [
+        {
+          "label": "Lv1",
+          "text": "麗らかな冬を知る鳥は、夜明け前の空に留まるもう一羽の側に寄り添い続ける。いつか共に飛び立てる日が来るまで──1ターン目の自身の行動終了時、4ターンの間自身と自身に隣接する味方1体に、バトル中に自身と味方が受けた自傷ダメージによる総被ダメージ×40%の『シールド』を付与する（『シールド』の大きさは最大で付与者の攻撃力×300%まで）（解除不可）。"
+        },
+        {
+          "label": "Lv2",
+          "text": "さらにオートバトル・ボスバトル・無窮の塔で発動した場合、『シールド』を付与する効果が5ターン目の自身の行動終了時にも発動するようになる。"
+        },
+        {
+          "label": "Lv3",
+          "text": "さらにバトル開始時自身に1層の『多重バリア』を付与する（解除不可）。自身の最大HP×20%以上のダメージを受けると、バリアを1層消費してそのダメージを無効化する。"
+        },
+        {
+          "label": "Ex2",
+          "text": "冬麗を飛ぶ渡り鳥を強化する。『シールド』を付与する対象が自身と自身に隣接する味方2体になる。"
+        }
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "source": {
+    "app_version": "5.3.0",
+    "asset_version": "52e9b1a1fecbc146dfe774c4a5bcdb7558e0cd12_2",
+    "books": {
+      "ActiveSkillMB": {
+        "md5": "eb682854d864c6382a4f02fa6b74e6af",
+        "size": 865243
+      },
+      "CharacterCollectionLevelMB": {
+        "md5": "e1c7801cd3c59408a2dbdef71c241d06",
+        "size": 313040
+      },
+      "CharacterCollectionMB": {
+        "md5": "90a760be2861776277f7e9de47362d17",
+        "size": 23587
+      },
+      "CharacterMB": {
+        "md5": "22ce382af9e207e3f887329ad41acc41",
+        "size": 97960
+      },
+      "EquipmentExclusiveEffectMB": {
+        "md5": "b3e7f0178a412c2f6dcad6b32628177d",
+        "size": 190603
+      },
+      "EquipmentExclusiveSkillDescriptionMB": {
+        "md5": "b4ea3edcf94838c1355f3f6570bbbde8",
+        "size": 26032
+      },
+      "EquipmentMB": {
+        "md5": "e07c723f8449a43d3f4553b1a4a74c1f",
+        "size": 13121229
+      },
+      "PassiveSkillMB": {
+        "md5": "4663cb8689d6e9c82c47af237dd234e1",
+        "size": 985352
+      },
+      "TextResourceJaJpMB": {
+        "md5": "bb744e9ba54b573478dc7ccc55ba0a99",
+        "size": 6197233
+      },
+      "TextResourceZhCnMB": {
+        "md5": "6180155eda8d3679a5e804fc7dc8f3ea",
+        "size": 5465553
+      }
+    },
+    "generated_at": "2026-11-30T07:11:04.022000+00:00",
+    "master_version": "1796022664022"
+  }
+}
