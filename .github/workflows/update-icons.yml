@@ -23,21 +23,15 @@ jobs:
     timeout-minutes: 120
 
     steps:
-      - name: Check out image repository
+      - name: Check out image and tracker repository
         uses: actions/checkout@v6
-
-      - name: Check out tracker
-        uses: actions/checkout@v6
-        with:
-          repository: GuangShiX/mmtm-apk-tracker
-          path: _tracker
 
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: pip
-          cache-dependency-path: _tracker/requirements.txt
+          cache-dependency-path: tracker/requirements.txt
 
       - name: Install maintenance probe dependencies
         run: python -m pip install msgpack==1.1.2 requests==2.32.5
@@ -47,14 +41,14 @@ jobs:
         env:
           FORCE_UPDATE: ${{ github.event_name != 'schedule' || github.event.schedule == '37 0,12,18 * * *' }}
         run: >-
-          python _tracker/maintenance.py
+          python tracker/maintenance.py
           --start-offset-minutes 15
           --end-offset-minutes 15
           --github-output "$GITHUB_OUTPUT"
 
       - name: Install full Python dependencies
         if: steps.maintenance.outputs.should_run == 'true'
-        run: python -m pip install -r _tracker/requirements.txt
+        run: python -m pip install -r tracker/requirements.txt
 
       - name: Install Chinese fonts
         if: steps.maintenance.outputs.should_run == 'true'
@@ -67,7 +61,7 @@ jobs:
         if: steps.maintenance.outputs.should_run == 'true'
         continue-on-error: true
         run: >-
-          python _tracker/fallback.py
+          python tracker/fallback.py
           --auto-update
           --output .
           --repository GuangShiX/mmtm-assets-fallback
@@ -77,7 +71,7 @@ jobs:
         if: steps.images.outcome == 'success'
         continue-on-error: true
         run: >-
-          python _tracker/asset_requests.py
+          python tracker/asset_requests.py
           verify-repository
           --repository .
 
@@ -86,7 +80,7 @@ jobs:
         if: steps.maintenance.outputs.should_run == 'true'
         continue-on-error: true
         run: >-
-          python _tracker/master.py
+          python tracker/master.py
           --auto-update
           --language zh-CN
           --language ja-JP
@@ -98,7 +92,7 @@ jobs:
         if: steps.skills.outcome == 'success'
         shell: bash
         run: |
-          if python _tracker/skill_card.py \
+          if python tracker/skill_card.py \
             --verify-latest \
             --skills-dir skills \
             --output-dir cards/characters \
@@ -116,7 +110,7 @@ jobs:
         if: steps.skills.outcome == 'success' && steps.card_plan.outputs.needed == 'true'
         continue-on-error: true
         run: >-
-          python _tracker/skill_card.py
+          python tracker/skill_card.py
           --latest
           --skills-dir skills
           --output-dir cards/characters
@@ -129,7 +123,7 @@ jobs:
         if: always() && steps.skills.outcome == 'success'
         continue-on-error: true
         run: >-
-          python _tracker/skill_card.py
+          python tracker/skill_card.py
           --verify-latest
           --skills-dir skills
           --output-dir cards/characters

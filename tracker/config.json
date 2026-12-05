@@ -1,0 +1,21 @@
+{
+    "package_name": "jp.boi.mementomori.android",
+    "apkeep_path": "bin/apkeep.exe",
+    "source": "apk-pure",
+    "check_interval_seconds": 3600,
+    "download_retries": 3,
+    "download_timeout_seconds": 1800,
+    "verify_download_crc": true,
+    "google_play": {
+        "email": "",
+        "token": ""
+    },
+    "github_fallback": {
+        "repository": "GuangShiX/mmtm-assets-fallback"
+    },
+    "dirs": {
+        "apks": "apks",
+        "extracted": "extracted",
+        "reports": "reports"
+    }
+}

@@ -1,0 +1,10 @@
+# .gitignore
+.env
+fallback_dist/
+bin/
+apks/
+extracted/
+reports/
+.tracker.lock
+__pycache__/
+*.pyc

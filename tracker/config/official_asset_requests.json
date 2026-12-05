@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "game": "MementoMori",
+  "policy": {
+    "owner": "mmtm-apk-tracker",
+    "generated_repository": "GuangShiX/mmtm-assets-fallback",
+    "rule": "Register exact official assets when a consumer needs them. Keep the complete compact player-avatar inventory and canonical small-icon families; never bulk-publish unrelated full-resolution game art."
+  },
+  "groups": [
+    {
+      "id": "helper-summon-controls",
+      "category": "ui",
+      "kind": "official-ui-sprite",
+      "delivery": "package",
+      "consumers": ["mementomori-helper-web:summon-workbench"],
+      "reason": "Two non-sliced official Gacha decorations actually consumed by the character-illustration summon page; backgrounds and banners are not part of this consumer subset.",
+      "names": ["decoration_title.png", "image_magic_circle_03.png"]
+    },
+    {
+      "id": "helper-summon-workbench",
+      "category": "ui",
+      "kind": "official-ui-sprite",
+      "delivery": "package",
+      "consumers": ["mementomori-helper-web:summon-workbench"],
+      "reason": "Selected official Gacha backgrounds, pool banners and non-sliced decorative Sprites for the independent summon workbench; no remote publication is implied by a local subset export.",
+      "names": [
+        "GACHA_BG_000001.png",
+        "GACHA_BG_000015.png",
+        "GACHA_BANNER_000001.png",
+        "GACHA_BANNER_000002.png",
+        "GACHA_BANNER_000015.png",
+        "MagicCircle01.png",
+        "image_magic_circle_03.png",
+        "decoration_title.png",
+        "title_bg_01.png",
+        "frame_camp.png"
+      ]
+    },
+    {
+      "id": "avatar-compositor-core",
+      "category": "ui",
+      "kind": "official-ui-sprite",
+      "delivery": "package",
+      "consumers": [
+        "mementomori-helper-master:character-avatar-compositor"
+      ],
+      "reason": "Official frames, element badges and shared chrome used to compose data-bearing character portraits.",
+      "names": [
+        "Background_Default.png",
+        "frame_common_lr_slice.png",
+        "frame_common_slice.png",
+        "frame_common_watercolor.png",
+        "frame_decoration_rplus.png",
+        "frame_decoration_srplus.png",
+        "frame_decoration_ssrplus.png",
+        "frame_decoration_urplus.png",
+        "frame_sphere_metal.png",
+        "frame_sphere_watercolor.png",
+        "icon_element_0.png",
+        "icon_element_1.png",
+        "icon_element_2.png",
+        "icon_element_3.png",
+        "icon_element_4.png",
+        "icon_element_5.png",
+        "icon_element_6.png",
+        "icon_rarity_plus_star_1.png",
+        "icon_rarity_plus_star_2.png",
+        "plate_character.png",
+        "tab_bg.png"
+      ]
+    },
+    {
+      "id": "character-menu-workbench",
+      "category": "ui",
+      "kind": "official-ui-sprite",
+      "delivery": "package",
+      "consumers": [
+        "mementomori-helper-web:character-workbench"
+      ],
+      "reason": "Exact Sprite dependencies proven by the official CharacterMenuViewController prefab.",
+      "evidence": {
+        "prefab_sha256": "a8029100b538090281a277c39351d501ff481478f04b2244414d4e4b4b3b67b6"
+      },
+      "names": [
+        "arrow_s_03.png",
+        "base_badge.png",
+        "base_empty_01.png",
+        "base_filter_01.png",
+        "base_filter_02.png",
+        "base_headline_01.png",
+        "base_l_01.png",
+        "base_number_02.png",
+        "base_number_05.png",
+        "base_number_06.png",
+        "base_number_07.png",
+        "base_s_03.png",
+        "base_scenario.png",
+        "base_square_02.png",
+        "base_square_03.png",
+        "base_square_04.png",
+        "base_white.png",
+        "button_l_01.png",
+        "button_l_01_white.png",
+        "button_m_02.png",
+        "button_plus_01.png",
+        "button_s_01.png",
+        "decoration_border_02.png",
+        "decoration_brush_02.png",
+        "equipment_synchro_cell_base.png",
+        "equipment_synchro_chain.png",
+        "frame_decoration_rplus.png",
+        "gradation_01.png",
+        "gradation_02.png",
+        "icon_battle_power_01.png",
+        "icon_check_03.png",
+        "icon_element_1.png",
+        "icon_element_2.png",
+        "icon_element_3.png",
+        "icon_element_4.png",
+        "icon_element_5.png",
+        "icon_element_6.png",
+        "icon_fragment.png",
+        "icon_guest.png",
+        "icon_job_warrior.png",
+        "icon_job_sniper.png",
+        "icon_job_sorcerer.png",
+        "icon_lock.png",
+        "icon_lock_equipment.png",
+        "icon_monologue.png",
+        "icon_playericon.png",
+        "icon_plus.png",
+        "icon_rarity_plus_star_1.png",
+        "icon_sort.png",
+        "image_levellink.png",
+        "plate_character.png",
+        "plate_character_white_slice.png",
+        "scrollbar_background_02.png",
+        "scrollbar_foreground.png",
+        "sliderbar_foreground.png",
+        "toggle_01_off.png",
+        "toggle_all_off.png",
+        "toggle_all_on.png",
+        "toggle_attribute_off.png",
+        "toggle_attribute_on.png"
+      ]
+    },
+    {
+      "id": "team-builder-profession-icons",
+      "category": "ui",
+      "kind": "official-ui-sprite",
+      "delivery": "package",
+      "consumers": [
+        "mementomori-team-builder:character-profession"
+      ],
+      "reason": "The team builder shows the official warrior, sniper and sorcerer profession badges next to character portraits.",
+      "evidence": {
+        "bundle": "d8e6c8c3a22da3265163f34736d7d400",
+        "source": "Official APK AtlasCommonIcon Sprite objects"
+      },
+      "names": [
+        "icon_job_warrior.png",
+        "icon_job_sniper.png",
+        "icon_job_sorcerer.png"
+      ]
+    },
+    {
+      "id": "helper-common-gameplay-ui",
+      "category": "ui",
+      "kind": "official-ui-sprite",
+      "delivery": "package",
+      "consumers": [
+        "mementomori-helper-master:gameplay-ui"
+      ],
+      "reason": "Frequently reused gameplay chrome and mode art identified by the Helper official-asset audit.",
+      "names": [
+        "toggle_04_off.png",
+        "base_metal.png",
+        "base_ribbon_01.png",
+        "Castle_0_0.png",
+        "Castle_0_1.png",
+        "Castle_0_2.png",
+        "Castle_1_0.png",
+        "Castle_1_1.png",
+        "Castle_1_2.png",
+        "Map_0.png",
+        "Map_1.png",
+        "RQB_000001.png",
+        "RQB_000002.png",
+        "RQB_000003.png",
+        "RQB_000004.png",
+        "RQB_000005.png"
+      ]
+    },
+    {
+      "id": "all-standard-player-icons",
+      "category": "characters",
+      "kind": "standard-player-icon",
+      "delivery": "package-or-addressables",
+      "consumers": [
+        "mementomori-helper-master:player-avatar",
+        "mementomori-helper-web:player-avatar"
+      ],
+      "reason": "Complete compact ordinary player-avatar inventory derived from CharacterMB, retained so every official selectable portrait remains available after an account switches avatars.",
+      "inventory": {
+        "file": "player_avatar_inventory.json",
+        "section": "standard_player_icons"
+      }
+    },
+    {
+      "id": "helper-exchange-shop-chrome",
+      "category": "ui",
+      "kind": "official-ui-sprite",
+      "delivery": "package",
+      "consumers": [
+        "mementomori-helper-web:shop-card-master"
+      ],
+      "reason": "ExchangeMainViewController: common product panel, orange purchase button, tab background and selected cursor.",
+      "names": [
+        "base_l_01.png",
+        "tab_bg.png",
+        "button_l_01_orange.png",
+        "ItemIconCursor_cornerA.png",
+        "ItemIconCursor_cornerB.png",
+        "ItemIconCursor_lineA1.png",
+        "ItemIconCursor_lineA2.png",
+        "ItemIconCursor_lineB1.png",
+        "ItemIconCursor_lineB2.png",
+        "ItemIconCursor_point.png"
+      ]
+    },
+    {
+      "id": "helper-exchange-shop-tabs",
+      "category": "ui",
+      "kind": "official-ui-sprite",
+      "delivery": "addressables",
+      "consumers": [
+        "mementomori-helper-web:shop-category-navigation"
+      ],
+      "reason": "Exact UI/Exchange Sprite keys from official 4.21.0 catalog; storefronts, currencies, active event and watercolor decoration.",
+      "assets": [
+        {
+          "name": "TabDecoration_01.png",
+          "addressable_key": "UI/Exchange/TabDecoration/TabDecoration_01"
+        },
+        {
+          "name": "TabDecoration_02.png",
+          "addressable_key": "UI/Exchange/TabDecoration/TabDecoration_02"
+        },
+        {
+          "name": "TabDecoration_03.png",
+          "addressable_key": "UI/Exchange/TabDecoration/TabDecoration_03"
+        },
+        {
+          "name": "TabDecoration_04.png",
+          "addressable_key": "UI/Exchange/TabDecoration/TabDecoration_04"
+        },
+        {
+          "name": "TabDecoration_05.png",
+          "addressable_key": "UI/Exchange/TabDecoration/TabDecoration_05"
+        },
+        {
+          "name": "TabIcon_000001.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000001"
+        },
+        {
+          "name": "TabIcon_000002.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000002"
+        },
+        {
+          "name": "TabIcon_000003.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000003"
+        },
+        {
+          "name": "TabIcon_000004.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000004"
+        },
+        {
+          "name": "TabIcon_000005.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000005"
+        },
+        {
+          "name": "TabIcon_000006.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000006"
+        },
+        {
+          "name": "TabIcon_000007.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000007"
+        },
+        {
+          "name": "TabIcon_000008.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000008"
+        },
+        {
+          "name": "TabIcon_000009.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000009"
+        },
+        {
+          "name": "TabIcon_000010.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000010"
+        },
+        {
+          "name": "TabIcon_000011.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000011"
+        },
+        {
+          "name": "TabIcon_000012.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000012"
+        },
+        {
+          "name": "TabIcon_000013.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000013"
+        },
+        {
+          "name": "TabIcon_000016.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000016"
+        },
+        {
+          "name": "TabIcon_000043.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000043"
+        },
+        {
+          "name": "TabIcon_000060.png",
+          "addressable_key": "UI/Exchange/TabIcon/TabIcon_000060"
+        },
+        {
+          "name": "TabSpecial_01.png",
+          "addressable_key": "UI/Exchange/TabSpecial/TabSpecial_01"
+        }
+      ]
+    }
+  ]
+}
