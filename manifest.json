@@ -5,28 +5,28 @@
   "version": "5.3.0",
   "ref": "main",
   "archive_ref": "v5.3.0",
-  "generated_at": "2026-12-05T08:21:09.867969+00:00",
+  "generated_at": "2026-12-11T06:04:48.443455+00:00",
   "base_url": "https://raw.githubusercontent.com/GuangShiX/mmtm-assets-fallback/main",
   "cache_strategy": "stable-path-sha256",
-  "asset_count": 2268,
-  "total_bytes": 77131156,
+  "asset_count": 2269,
+  "total_bytes": 77149665,
   "category_counts": {
     "characters": 291,
     "enemies": 60,
     "equipment": 938,
-    "items": 262,
+    "items": 263,
     "skills": 525,
     "spheres": 64,
     "ui": 128
   },
   "generation_mode": "critical-package-plus-official-hot-update",
-  "asset_version": "52e9b1a1fecbc146dfe774c4a5bcdb7558e0cd12_2",
-  "master_version": "1796275846828",
-  "hot_update_asset_count": 94,
+  "asset_version": "487699cbf608f6b4ead251d7357c1f365135a235_2",
+  "master_version": "1796880778822",
+  "hot_update_asset_count": 95,
   "hot_update_category_counts": {
     "characters": 28,
     "equipment": 30,
-    "items": 15,
+    "items": 16,
     "ui": 21
   },
   "request_registry_sha256": "39717dbabda1c8e3a5ebb1fb41eb91177b06eff70c586e812e5992add110a4c9",
@@ -17204,6 +17204,20 @@
       ],
       "source_catalog_keys": [
         "Icon/Item/Item_0269"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0270.png",
+      "path": "assets/items/Item_0270.png",
+      "sha256": "757a4320ffd248d74a18980a8a7a939365ae5ffdb3bccad9decc138b42bc42bd",
+      "size": 18509,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0270.png",
+      "source_bundles": [
+        "f642e4ae67acbda465205738ed1e9421.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0270"
       ]
     },
     {
