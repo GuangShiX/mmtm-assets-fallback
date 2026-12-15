@@ -821,6 +821,7 @@
         "PhysicalDamageRelax": 0,
         "Speed": 3037
       },
+      "IsCollaborationCharacter": false,
       "IsIgnore": null,
       "ItemRarityFlags": 64,
       "JobFlags": 2,
@@ -1312,51 +1313,51 @@
   ],
   "schema_version": 3,
   "source": {
-    "app_version": "5.3.0",
-    "asset_version": "487699cbf608f6b4ead251d7357c1f365135a235_2",
+    "app_version": "5.4.2",
+    "asset_version": "4a8dcb9509ed1c3cdc24362253f04b3129933bfc_2",
     "books": {
       "ActiveSkillMB": {
-        "md5": "eb682854d864c6382a4f02fa6b74e6af",
-        "size": 865243
+        "md5": "6d7732778dbb89575e11fa33eb428ee2",
+        "size": 881636
       },
       "CharacterCollectionLevelMB": {
-        "md5": "e1c7801cd3c59408a2dbdef71c241d06",
-        "size": 313040
+        "md5": "577e07a69fd1d497e733e7b8b1452feb",
+        "size": 316200
       },
       "CharacterCollectionMB": {
-        "md5": "90a760be2861776277f7e9de47362d17",
-        "size": 23587
+        "md5": "b88854f5a242afa396c73fa96399f289",
+        "size": 23821
       },
       "CharacterMB": {
-        "md5": "22ce382af9e207e3f887329ad41acc41",
-        "size": 97960
+        "md5": "4018d42334da46eb19dcb0e75389fd15",
+        "size": 103842
       },
       "EquipmentExclusiveEffectMB": {
-        "md5": "b3e7f0178a412c2f6dcad6b32628177d",
-        "size": 190603
+        "md5": "de62e7c4c7c003aa4a9e0ee063edaa58",
+        "size": 193761
       },
       "EquipmentExclusiveSkillDescriptionMB": {
-        "md5": "b4ea3edcf94838c1355f3f6570bbbde8",
-        "size": 26032
+        "md5": "ba86b773ec9b5f840bbf85aa604df166",
+        "size": 26461
       },
       "EquipmentMB": {
-        "md5": "e07c723f8449a43d3f4553b1a4a74c1f",
-        "size": 13121229
+        "md5": "8bc988fffc9d190b0857a0066f83b97f",
+        "size": 13303421
       },
       "PassiveSkillMB": {
-        "md5": "4663cb8689d6e9c82c47af237dd234e1",
-        "size": 985352
+        "md5": "caa28aa8f178460cc761fdffdadfa7d1",
+        "size": 1003176
       },
       "TextResourceJaJpMB": {
-        "md5": "ccf1ad839d72c4232166d664ce0cf832",
-        "size": 6198413
+        "md5": "db3e739f3ae47d2ece58aec3b0bd82af",
+        "size": 6321183
       },
       "TextResourceZhCnMB": {
-        "md5": "a41aefedd68ec3d9ad9a76e0bbd1b3fe",
-        "size": 5466549
+        "md5": "8d0e177962b9c4f70102d05fac4d7b99",
+        "size": 5572318
       }
     },
-    "generated_at": "2026-12-10T05:32:58.822000+00:00",
-    "master_version": "1796880778822"
+    "generated_at": "2026-12-14T08:06:01.346000+00:00",
+    "master_version": "1797235561346"
   }
 }

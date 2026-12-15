@@ -2,31 +2,31 @@
   "schema_version": 2,
   "game": "MementoMori",
   "package_name": "jp.boi.mementomori.android",
-  "version": "5.3.0",
+  "version": "5.4.2",
   "ref": "main",
-  "archive_ref": "v5.3.0",
-  "generated_at": "2026-12-11T06:04:48.443455+00:00",
+  "archive_ref": "v5.4.2",
+  "generated_at": "2026-12-15T10:18:02.683147+00:00",
   "base_url": "https://raw.githubusercontent.com/GuangShiX/mmtm-assets-fallback/main",
   "cache_strategy": "stable-path-sha256",
-  "asset_count": 2269,
-  "total_bytes": 77149665,
+  "asset_count": 2297,
+  "total_bytes": 77776801,
   "category_counts": {
-    "characters": 291,
+    "characters": 295,
     "enemies": 60,
-    "equipment": 938,
-    "items": 263,
+    "equipment": 950,
+    "items": 275,
     "skills": 525,
     "spheres": 64,
     "ui": 128
   },
   "generation_mode": "critical-package-plus-official-hot-update",
-  "asset_version": "487699cbf608f6b4ead251d7357c1f365135a235_2",
-  "master_version": "1796880778822",
-  "hot_update_asset_count": 95,
+  "asset_version": "4a8dcb9509ed1c3cdc24362253f04b3129933bfc_2",
+  "master_version": "1797235561346",
+  "hot_update_asset_count": 123,
   "hot_update_category_counts": {
-    "characters": 28,
-    "equipment": 30,
-    "items": 16,
+    "characters": 32,
+    "equipment": 42,
+    "items": 28,
     "ui": 21
   },
   "request_registry_sha256": "39717dbabda1c8e3a5ebb1fb41eb91177b06eff70c586e812e5992add110a4c9",
@@ -3126,6 +3126,20 @@
     },
     {
       "category": "characters",
+      "name": "CHR_000142_00_s.png",
+      "path": "assets/characters/CHR_000142_00_s.png",
+      "sha256": "c7f88588b33f365737f3a66f513523b0a6a4363323c824c0c089040e1991ba21",
+      "size": 38867,
+      "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000142/CHR_000142_00_s.png",
+      "source_bundles": [
+        "ce033adc163b5b00a3e5853618a80030.bundle"
+      ],
+      "source_catalog_keys": [
+        "CharacterIcon/CHR_000142/CHR_000142_00_s"
+      ]
+    },
+    {
+      "category": "characters",
       "name": "CHR_000148_00_em_001.png",
       "path": "assets/characters/CHR_000148_00_em_001.png",
       "sha256": "93964971e4c1b5213932f33f32344c89bfc5e63df5be95a48309e630914a5e21",
@@ -3262,7 +3276,7 @@
         "CharacterIcon/CHR_000154/CHR_000154_00_s"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000154/CHR_000154_00_s.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "characters",
@@ -3277,7 +3291,7 @@
         "CharacterIcon/CHR_000155/CHR_000155_00_s"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000155/CHR_000155_00_s.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "characters",
@@ -3291,8 +3305,7 @@
       ],
       "source_catalog_keys": [
         "CharacterIcon/CHR_000156/CHR_000156_00_s"
-      ],
-      "preserved_from_version": "5.2.0"
+      ]
     },
     {
       "category": "characters",
@@ -3307,7 +3320,7 @@
         "CharacterIcon/CHR_000157/CHR_000157_00_s"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000157/CHR_000157_00_s.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "characters",
@@ -3321,6 +3334,48 @@
       ],
       "source_catalog_keys": [
         "CharacterIcon/CHR_000158/CHR_000158_00_s"
+      ]
+    },
+    {
+      "category": "characters",
+      "name": "CHR_000159_00_s.png",
+      "path": "assets/characters/CHR_000159_00_s.png",
+      "sha256": "617da80abdb749e4b71afd26a71895112d3e94c5aecc25281748f49c2d18a813",
+      "size": 39290,
+      "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000159/CHR_000159_00_s.png",
+      "source_bundles": [
+        "17a4cb28437e8f489d85b4a2636f2dd6.bundle"
+      ],
+      "source_catalog_keys": [
+        "CharacterIcon/CHR_000159/CHR_000159_00_s"
+      ]
+    },
+    {
+      "category": "characters",
+      "name": "CHR_000160_00_s.png",
+      "path": "assets/characters/CHR_000160_00_s.png",
+      "sha256": "fe03b94578461b4c68c82ab4ffdff0ea085397ad3d9132f12f9c05f14ada5ef8",
+      "size": 34635,
+      "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000160/CHR_000160_00_s.png",
+      "source_bundles": [
+        "d6b4bf89094b6d80554c05aa00c6bc23.bundle"
+      ],
+      "source_catalog_keys": [
+        "CharacterIcon/CHR_000160/CHR_000160_00_s"
+      ]
+    },
+    {
+      "category": "characters",
+      "name": "CHR_000160_01_s.png",
+      "path": "assets/characters/CHR_000160_01_s.png",
+      "sha256": "120e7ab6d7e05388b1f47e9d24896b21a9ffbf44f9e760cc98e8af4572884a68",
+      "size": 34673,
+      "source_resource_key": "Assets/AddressableConvertAssets/CharacterIcon/CHR_000160/CHR_000160_01_s.png",
+      "source_bundles": [
+        "2961ce3741f7843844c44d3d8003ad1d.bundle"
+      ],
+      "source_catalog_keys": [
+        "CharacterIcon/CHR_000160/CHR_000160_01_s"
       ]
     },
     {
@@ -13643,6 +13698,90 @@
     },
     {
       "category": "equipment",
+      "name": "EQP_000951.png",
+      "path": "assets/equipment/EQP_000951.png",
+      "sha256": "6e3a122d883f015a7f0b98ffa791798f7d5cd1ed69c1dfafd7badc8323e446e0",
+      "size": 14463,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_000951.png",
+      "source_bundles": [
+        "bc3d7981610d02a4832826cd3a0a47d9.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_000951"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_000952.png",
+      "path": "assets/equipment/EQP_000952.png",
+      "sha256": "80329acc26f19ec249bed841d54f3d7f1ec75131aedc02b7ffda00d3231742c6",
+      "size": 17794,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_000952.png",
+      "source_bundles": [
+        "a6e5af4be747238ff6395eb59af12a55.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_000952"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_000953.png",
+      "path": "assets/equipment/EQP_000953.png",
+      "sha256": "2a78a1a13abf68cf84f2d4f04949e32f5ebda3501632c111c3a8e3213f31431d",
+      "size": 18817,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_000953.png",
+      "source_bundles": [
+        "489bc2ecbde1c9b79f70ac0f8dd11b7d.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_000953"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_000954.png",
+      "path": "assets/equipment/EQP_000954.png",
+      "sha256": "fce830b31539edfe6370bfa9247a1042a642271c5c5e3b620df56c247b543c73",
+      "size": 23379,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_000954.png",
+      "source_bundles": [
+        "fead8b5c124486a8e99a6849bfa2b5bf.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_000954"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_000955.png",
+      "path": "assets/equipment/EQP_000955.png",
+      "sha256": "ab84e94e9b7e34c5858e83428aed6fb4acefedd9c363f0bef7fc98dcaaf8db7f",
+      "size": 25586,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_000955.png",
+      "source_bundles": [
+        "b6149d7068c5003e00bceb6d6883fea6.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_000955"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_000956.png",
+      "path": "assets/equipment/EQP_000956.png",
+      "sha256": "06b1b0aebf4000289c86537318fe9b3e04c4b08bdbcdba91a8973dffd64a5e2e",
+      "size": 27337,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_000956.png",
+      "source_bundles": [
+        "0082cd3abfce3a890d978d80bfc2c766.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_000956"
+      ]
+    },
+    {
+      "category": "equipment",
       "name": "EQP_000987.png",
       "path": "assets/equipment/EQP_000987.png",
       "sha256": "ad3e6cff09f25aef0cc2eb08faf7e253f650fbab8ad7d2e0e746d0a5e34ee6e7",
@@ -14389,6 +14528,90 @@
       ],
       "source_catalog_keys": [
         "Icon/Equipment/EQP_001052"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001053.png",
+      "path": "assets/equipment/EQP_001053.png",
+      "sha256": "42da989cb8b54bdff8cbca2ee563470ab391d021161c9d39fde10ce4bba09d9a",
+      "size": 25794,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001053.png",
+      "source_bundles": [
+        "7b14c626d0cc8fea07e296d8a9d0d2bd.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001053"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001054.png",
+      "path": "assets/equipment/EQP_001054.png",
+      "sha256": "cc409f46519f33acebbf9f12974bfd6ace899060e237f4d5e451f53df6bb91a1",
+      "size": 27120,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001054.png",
+      "source_bundles": [
+        "e1316dd96d4c60fcc18f1f6a8d39ca4b.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001054"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001055.png",
+      "path": "assets/equipment/EQP_001055.png",
+      "sha256": "346e5b89d369418dae8503c014c75e1089636a3ee49ef7a79c188c5e3111db20",
+      "size": 27410,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001055.png",
+      "source_bundles": [
+        "fc2ece17c993846df7f386895c5b395d.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001055"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001056.png",
+      "path": "assets/equipment/EQP_001056.png",
+      "sha256": "80cb140607ea8286ad61176d54a6235d4441e573f4e57ed8bbf7661bf85d812a",
+      "size": 27651,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001056.png",
+      "source_bundles": [
+        "7c05fe487d3af9d4be06036570dd5f51.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001056"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001057.png",
+      "path": "assets/equipment/EQP_001057.png",
+      "sha256": "c311a534f5b4d37692f9631fcddd46e973b70321394c56ae76acc5a3620000f2",
+      "size": 32413,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001057.png",
+      "source_bundles": [
+        "5ecdf143de38b03dab8d79bb0ae210fd.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001057"
+      ]
+    },
+    {
+      "category": "equipment",
+      "name": "EQP_001058.png",
+      "path": "assets/equipment/EQP_001058.png",
+      "sha256": "c263c724a34dbb5e636b77941c812b8f13607207067c136774d4bb83bc111997",
+      "size": 32897,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Equipment/EQP_001058.png",
+      "source_bundles": [
+        "9749bd022bc2cf23b5a7d02bbe9117b8.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Equipment/EQP_001058"
       ]
     },
     {
@@ -16967,6 +17190,104 @@
     },
     {
       "category": "items",
+      "name": "Item_0242.png",
+      "path": "assets/items/Item_0242.png",
+      "sha256": "a138fe9ce1e59f9f016f5b62aca67748f946fc9c432d6894969359f9a91dc606",
+      "size": 14674,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0242.png",
+      "source_bundles": [
+        "a49fa443b4837814a54d7f40305e10bb.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0242"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0243.png",
+      "path": "assets/items/Item_0243.png",
+      "sha256": "285a06e79e3b0e14657f26cb65022c60a053d6fef8863dbd9a2e668d396b623e",
+      "size": 10431,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0243.png",
+      "source_bundles": [
+        "33bcf5cbb89f41a1d5c9d9a735cae2ea.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0243"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0244.png",
+      "path": "assets/items/Item_0244.png",
+      "sha256": "e81d3e8cdb144fde2709a0f2511f108ef33054deb75bf0ca1cc6bb8f7ac498c4",
+      "size": 18101,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0244.png",
+      "source_bundles": [
+        "724706faa12910efa7c731b6b41e5a07.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0244"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0245.png",
+      "path": "assets/items/Item_0245.png",
+      "sha256": "40d1227c19a35ead944a108a57f1f196b2f381e381869579ffd75712197461f7",
+      "size": 14306,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0245.png",
+      "source_bundles": [
+        "9482357c002b66e86118a4a489734d1e.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0245"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0246.png",
+      "path": "assets/items/Item_0246.png",
+      "sha256": "9db7f3034921bb2ab40fb7ca4a4488d68955ec2c17dc6448210c5ef3db7e6595",
+      "size": 14965,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0246.png",
+      "source_bundles": [
+        "dbccbeb7bfd36ad782a8a18d6a08e696.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0246"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0247.png",
+      "path": "assets/items/Item_0247.png",
+      "sha256": "04a64799a5210d0e0ccad1275c979929242e2d4fd5e976ab275441ac07d0d734",
+      "size": 14821,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0247.png",
+      "source_bundles": [
+        "c527313d1d00be4304db248c1937c5bd.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0247"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0248.png",
+      "path": "assets/items/Item_0248.png",
+      "sha256": "b6e84e880b2b53d4cff0d8c9d4c862b347c9ee63e546ff373d3969bdc2460d5b",
+      "size": 14703,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0248.png",
+      "source_bundles": [
+        "d44a6480ff6a3fa1724c772a0e75e43e.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0248"
+      ]
+    },
+    {
+      "category": "items",
       "name": "Item_0250.png",
       "path": "assets/items/Item_0250.png",
       "sha256": "b17a327509c54daa7b07300911cf04ba02c58c3579c84718bf71133f6cc9e24c",
@@ -17330,6 +17651,76 @@
       ],
       "source_catalog_keys": [
         "Icon/Item/Item_0279"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0280.png",
+      "path": "assets/items/Item_0280.png",
+      "sha256": "c95fb6eb3b0afb745d4f123966f0332ee90d4d45e8ff01b4b0fd8b743b9f78ab",
+      "size": 16255,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0280.png",
+      "source_bundles": [
+        "11f5191e34eb7dd03eaa961972cc92db.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0280"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0281.png",
+      "path": "assets/items/Item_0281.png",
+      "sha256": "d66c3cb12c3531505c8a8a4682e34b1e0d4a6230294b682fc40c7f8e95b22e28",
+      "size": 14203,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0281.png",
+      "source_bundles": [
+        "e24f4c18c3012d0d5bf80cdc749f91d9.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0281"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0282.png",
+      "path": "assets/items/Item_0282.png",
+      "sha256": "a72779572ed3cce4564624b1cd9a1d81c46623f543e316c29c21767f87439106",
+      "size": 14851,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0282.png",
+      "source_bundles": [
+        "956e7991430449c7014ce0c8d870a0d2.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0282"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0283.png",
+      "path": "assets/items/Item_0283.png",
+      "sha256": "9a8165eed465e218894cd31e257689821a86fe56bb45da030e3d562193c80947",
+      "size": 15141,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0283.png",
+      "source_bundles": [
+        "c3f9b2ef60e9dcd7b766fb83305c9004.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0283"
+      ]
+    },
+    {
+      "category": "items",
+      "name": "Item_0284.png",
+      "path": "assets/items/Item_0284.png",
+      "sha256": "69e39fb291cf0a222bd41cf5e848707da4e9dd9e8d1b6d91fb565e23226f4380",
+      "size": 15473,
+      "source_resource_key": "Assets/AddressableConvertAssets/Icon/Item/Item_0284.png",
+      "source_bundles": [
+        "f58d84939c0bb5a1643e5d9a7e1a1cac.bundle"
+      ],
+      "source_catalog_keys": [
+        "Icon/Item/Item_0284"
       ]
     },
     {
@@ -23036,75 +23427,75 @@
       "path": "assets/skills/icon_battle_effect_6001.png",
       "sha256": "2dc9d4e4249b98a898bda6fd2521716ad40c57d0b65e3e9f9e36d4c94c3d9a55",
       "size": 10724,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-3189177917557667910",
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-3189177917557667910",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "skills",
       "name": "icon_battle_effect_6002.png",
       "path": "assets/skills/icon_battle_effect_6002.png",
-      "sha256": "5c7afc1883a61efedc88e49e132aee53a585f621f35b49feea5b2cbb921d7fea",
-      "size": 4245,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-5044448767146091250",
+      "sha256": "3970d19f5d39e8b1354f0501baa9555c9d95dfc7edf616069443e2df6e0e3210",
+      "size": 4142,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-5044448767146091250",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "skills",
       "name": "icon_battle_effect_6003.png",
       "path": "assets/skills/icon_battle_effect_6003.png",
-      "sha256": "030ef4002c5d8986841cf2c31007d81c54aa40f6a9ca5eecf33842cbd2387e0e",
-      "size": 1915,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-7991909516045143700",
+      "sha256": "6b9534f830e687fdbe13d900f3ce8bb7c007f9c12be6a18267ffedf7bb58de13",
+      "size": 2160,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-7991909516045143700",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "skills",
       "name": "icon_battle_effect_6004.png",
       "path": "assets/skills/icon_battle_effect_6004.png",
-      "sha256": "b06a213749c8105d966b5779ba2ce14b713e56e5fbd479cd639663dea767d0d4",
-      "size": 2210,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:5378885374425760444",
+      "sha256": "83c315f411fc8c385df3718a08c35aa130198c934b68c060a466ee2d2be5f897",
+      "size": 2264,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:5378885374425760444",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "skills",
       "name": "icon_battle_effect_buff.png",
       "path": "assets/skills/icon_battle_effect_buff.png",
-      "sha256": "44865a1c75f8ddaafe1444379e1c44e96ad98f4ec9c18cb1ed91d945ad4de8b4",
-      "size": 1225,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-5213620105662272911",
+      "sha256": "faa1813352b12dc4ee41ea5b66cbacc1b475cc7833475f18eac5c5e552eefcd4",
+      "size": 1248,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-5213620105662272911",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "skills",
       "name": "icon_battle_effect_debuff.png",
       "path": "assets/skills/icon_battle_effect_debuff.png",
-      "sha256": "d490c673bb7a3f6a03bfb6cec2c87e67a06adda925617d7a390453652fd80f56",
-      "size": 1194,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:3275623893120344880",
+      "sha256": "19829ea79e7e698846127c8ac08d5a39d25b47ef4bcc1aebebd6277938ad20ed",
+      "size": 1345,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:3275623893120344880",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "skills",
       "name": "icon_battle_effect_lock.png",
       "path": "assets/skills/icon_battle_effect_lock.png",
-      "sha256": "86465088f43bf560244860ca7526d97962cb99ac6c76bc8ed809dfb8aad67302",
-      "size": 956,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:5890626276032891605",
+      "sha256": "a2d859509bec85d70ec403f6bf4a635b534bbbb03420e8f9caf934114c9c90a2",
+      "size": 971,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:5890626276032891605",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
@@ -24121,7 +24512,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_01"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_01.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24136,7 +24527,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_02"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_02.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24151,7 +24542,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_03"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_03.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24166,7 +24557,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_04"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_04.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24181,7 +24572,7 @@
         "UI/Exchange/TabDecoration/TabDecoration_05"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabDecoration/TabDecoration_05.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24196,7 +24587,7 @@
         "UI/Exchange/TabIcon/TabIcon_000001"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000001.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24211,7 +24602,7 @@
         "UI/Exchange/TabIcon/TabIcon_000002"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000002.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24226,7 +24617,7 @@
         "UI/Exchange/TabIcon/TabIcon_000003"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000003.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24241,7 +24632,7 @@
         "UI/Exchange/TabIcon/TabIcon_000004"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000004.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24256,7 +24647,7 @@
         "UI/Exchange/TabIcon/TabIcon_000005"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000005.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24271,7 +24662,7 @@
         "UI/Exchange/TabIcon/TabIcon_000006"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000006.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24286,7 +24677,7 @@
         "UI/Exchange/TabIcon/TabIcon_000007"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000007.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24301,7 +24692,7 @@
         "UI/Exchange/TabIcon/TabIcon_000008"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000008.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24316,7 +24707,7 @@
         "UI/Exchange/TabIcon/TabIcon_000009"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000009.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24331,7 +24722,7 @@
         "UI/Exchange/TabIcon/TabIcon_000010"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000010.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24346,7 +24737,7 @@
         "UI/Exchange/TabIcon/TabIcon_000011"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000011.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24361,7 +24752,7 @@
         "UI/Exchange/TabIcon/TabIcon_000012"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000012.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24376,7 +24767,7 @@
         "UI/Exchange/TabIcon/TabIcon_000013"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000013.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24391,7 +24782,7 @@
         "UI/Exchange/TabIcon/TabIcon_000016"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000016.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
@@ -24406,13 +24797,13 @@
         "UI/Exchange/TabIcon/TabIcon_000043"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabIcon/TabIcon_000043.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
       "name": "TabIcon_000060.png",
       "path": "assets/ui/TabIcon_000060.png",
-      "preserved_from_version": "5.2.0",
+      "preserved_from_version": "5.3.0",
       "sha256": "7d2ac07c5d1170ddbdde36d454db9569ee36734413ca393533c8dc8f13cbf8f1",
       "size": 20824,
       "source_bundles": [
@@ -24436,28 +24827,28 @@
         "UI/Exchange/TabSpecial/TabSpecial_01"
       ],
       "source_resource_key": "Assets/AddressableConvertAssets/UI/Exchange/TabSpecial/TabSpecial_01.png",
-      "preserved_from_version": "5.2.0"
+      "preserved_from_version": "5.3.0"
     },
     {
       "category": "ui",
       "name": "arrow_s_03.png",
       "path": "assets/ui/arrow_s_03.png",
-      "sha256": "39e3c48cb69e067586b4536d2679dc76ded19c77e452febc4d1ef4f1ba4bb41c",
-      "size": 8942,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-7936630444619305876",
+      "sha256": "4a65917651fdded8d0d2a152c9176141b64aa78990ae1de46daf23bcb0c68289",
+      "size": 8698,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-7936630444619305876",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_badge.png",
       "path": "assets/ui/base_badge.png",
-      "sha256": "ae28e2a803a659dda5cb615a17751ae67dfbef625f7ac9d9f54c823b9241fc9b",
-      "size": 1911,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:7353049288387067519",
+      "sha256": "a81107f4ed4cec158273322ac0ffd0ca32c6d8a73c567bdb9f25184160ee86c8",
+      "size": 1932,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:7353049288387067519",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
@@ -24466,174 +24857,174 @@
       "path": "assets/ui/base_empty_01.png",
       "sha256": "37db05c7938a8bea22719a48eb5c3d57526114617d9bf5ad0e4517c870f88c0c",
       "size": 20918,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1773499283002002171",
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1773499283002002171",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_filter_01.png",
       "path": "assets/ui/base_filter_01.png",
-      "sha256": "cf9a614a25d6c7cef81be02cb53d06e509f1f18544dbe3384d99a5494ba2077b",
-      "size": 3394,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-3132984773571521735",
+      "sha256": "16290e15e84eff6cbdc89bdcd4bd02b4830baa7b1d8dd11dbec6fb553a4b57f0",
+      "size": 3318,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-3132984773571521735",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_filter_02.png",
       "path": "assets/ui/base_filter_02.png",
-      "sha256": "e890caebb9d40c4244c548b6f9ca4cebed4738bc0366663bea943d064df85ab1",
-      "size": 1143,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:122942991565598052",
+      "sha256": "65e3f63c31fda9218fb17484835f1feb5f21b03c9861522e247e21c36ca12646",
+      "size": 1184,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:122942991565598052",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_headline_01.png",
       "path": "assets/ui/base_headline_01.png",
-      "sha256": "f59036961f6c4677c63a80c0fa397777ad5b651bcaf3618d5c381bd76ab617dd",
-      "size": 10985,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1952638727236340029",
+      "sha256": "f4c955d33e3543cbbd7e162ba9f8c089be96ab0e1df854ea2700ccdf2d53c4ce",
+      "size": 10979,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1952638727236340029",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_l_01.png",
       "path": "assets/ui/base_l_01.png",
-      "sha256": "296bc9f374cc15e3f82ac55ff7b161c18d7bb16c24cdfc20e86f9f9a5e29ba2a",
-      "size": 7837,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-209331593658347362",
+      "sha256": "520dbc6f59227ffa6d648cd9a722250c1c3487a41ebf72985aa671d3234a9eeb",
+      "size": 8051,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-209331593658347362",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_metal.png",
       "path": "assets/ui/base_metal.png",
-      "sha256": "1b8b2ba5a94521055b1c939fa9222b6de046643e9752a9b4fcaf749e04cedd48",
-      "size": 23225,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:8786396882440038648",
+      "sha256": "ee46e985663fd1f2f19d8bb9a3fcc707f98e951684c2f840d7da16cc9f6c0a38",
+      "size": 23385,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:8786396882440038648",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_number_02.png",
       "path": "assets/ui/base_number_02.png",
-      "sha256": "c45e8d2e28fceca54bcc08b2feba7675f68b7f123519027e92fad25abc41a82f",
-      "size": 4323,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:5946256594037321492",
+      "sha256": "0aa60e748e9b21a80464899b66f33d09b00e9ac1adb425a07192210cdce465be",
+      "size": 4431,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:5946256594037321492",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_number_05.png",
       "path": "assets/ui/base_number_05.png",
-      "sha256": "b7f614455ef2d0a48059de49667d070699931b8cadcab501f0b960e68f9106f8",
-      "size": 2788,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-5439522325398417994",
+      "sha256": "c13ef4a2ace4eb52eb0fb3fbcf88ec289b753f24d0b5857823521a331b0eec7f",
+      "size": 2837,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-5439522325398417994",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_number_06.png",
       "path": "assets/ui/base_number_06.png",
-      "sha256": "56bf8f5a94249f9d870518c480d8a753b9e1034dd638dcd10b6af922e773c510",
-      "size": 7012,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1397767338018931938",
+      "sha256": "f397071be3156370f55acbd5e652f7d49bd327b8849618cb1d1b0148df07c8d5",
+      "size": 6999,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1397767338018931938",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_number_07.png",
       "path": "assets/ui/base_number_07.png",
-      "sha256": "f108e5d21453fc777b417b591ce9a8aa9863e95548ea02038a6efb4d878ad27b",
-      "size": 7252,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-322091196480969821",
+      "sha256": "e5591421e8a091a5add9cdb3ecc8bff4d2820c38845b3bd4b5726e77a1d3660e",
+      "size": 7369,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-322091196480969821",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_ribbon_01.png",
       "path": "assets/ui/base_ribbon_01.png",
-      "sha256": "fa8756799ab53a12eb38b12f5e9aadba79f54dfa09f06495ae394aa063698819",
-      "size": 13739,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-2213561631699853073",
+      "sha256": "d3f12ae0373aa63c09b0fbdce7f3590e08114729a27c3d3954dfdaf4d8de9bbf",
+      "size": 13531,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-2213561631699853073",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_s_03.png",
       "path": "assets/ui/base_s_03.png",
-      "sha256": "cb92e79d45ef13ee741af90beacf4fa83e0a8193eb0e607ca2c9f2784f891abd",
-      "size": 670,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:2581787357807244695",
+      "sha256": "fdc6da0a36065ab1b2227537ffb0cca97bc39859fc19716b8a5081da0a8e4a06",
+      "size": 639,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:2581787357807244695",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_scenario.png",
       "path": "assets/ui/base_scenario.png",
-      "sha256": "9fee22153fd375d065ca3296936982367f272675a1568f01b2b71a120dbfc0ee",
-      "size": 463,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-8607811319899876321",
+      "sha256": "d2515a5767b97c309e75615fccd41f690fdf6e6dec37b026710c1d5884dcfa05",
+      "size": 429,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-8607811319899876321",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_square_02.png",
       "path": "assets/ui/base_square_02.png",
-      "sha256": "f15e6583c1f95fb2828916f04978feba024767139e5e82370a18a726fbf866bb",
-      "size": 118,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:7177998034908807354",
+      "sha256": "fc6b35c1a4b31f0ac42961a5e80696120a69f422b0c3131681d8737fc3669ea9",
+      "size": 128,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:7177998034908807354",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_square_03.png",
       "path": "assets/ui/base_square_03.png",
-      "sha256": "5690e7f8d112185167bc577ce9a7b668ce3905aa4839931359a4a48d46e397ab",
-      "size": 3829,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-8143180566630208193",
+      "sha256": "607c19ac47cb61cf8ac0a74539cf5991f7effffec6bdca0e08bbc6569277c22c",
+      "size": 3738,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-8143180566630208193",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "base_square_04.png",
       "path": "assets/ui/base_square_04.png",
-      "sha256": "7a5487c12cd2b3f9ff548f0459904b3bcba6cf01d655615ee1d12211fed9e69e",
-      "size": 2817,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1684462749406366409",
+      "sha256": "c5adc4731304b28a4ff45913ee237c33a0d4d51537deb83850b3f7ced11140a5",
+      "size": 2826,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1684462749406366409",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
@@ -24642,97 +25033,97 @@
       "path": "assets/ui/base_white.png",
       "sha256": "d0fb55b22cf2ca0488497f2b25e99ae529aba7fa8c57b3d7615efd7b5c24746a",
       "size": 79,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1824546214925891967",
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1824546214925891967",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "button_l_01.png",
       "path": "assets/ui/button_l_01.png",
-      "sha256": "09d30247a10e8de5e0ffe39eef0f1cc6fd5b6d4be2017fb857e2e81f92f7a9e7",
-      "size": 19104,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:3238318852840847152",
+      "sha256": "5716ff01f4269bdc48582096e7c270aeeba44aa8f0807484fd05d01c0b909e7b",
+      "size": 18599,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:3238318852840847152",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "button_l_01_orange.png",
       "path": "assets/ui/button_l_01_orange.png",
-      "sha256": "647cd5cb99fb1031c1dfa7196eec951c229dd64438b9e4052287e4fc59f2f644",
-      "size": 19995,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:5171071323018679114",
+      "sha256": "50a850e3a655d1e412d6ee668cafeba7e2609bb941d4c0d37fb874226d116140",
+      "size": 19873,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:5171071323018679114",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "button_l_01_white.png",
       "path": "assets/ui/button_l_01_white.png",
-      "sha256": "1c10b40c9901257e42a287c79239281ddfb2f3dcb11b0754fa6429152a5e44e0",
-      "size": 17364,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:7791610343162537528",
+      "sha256": "3084773c22179a297fed2ae7788d2c214402f4195fe9d6aa2cac7f42b0b50590",
+      "size": 17372,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:7791610343162537528",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "button_m_02.png",
       "path": "assets/ui/button_m_02.png",
-      "sha256": "e78d76351468db7de1d0514f6c4d5a9ef12d0472ae928ad38399f6d79c27008d",
-      "size": 9953,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:7989500206908579775",
+      "sha256": "79861521faf337ae241882a40ceda271bebb0b771b54ff1147a1df935fb3a126",
+      "size": 9719,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:7989500206908579775",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "button_plus_01.png",
       "path": "assets/ui/button_plus_01.png",
-      "sha256": "142825e5d5da33901fc1315817928c1eddcd777b6765d59bac069064a57b8aca",
-      "size": 5001,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1030472395220465131",
+      "sha256": "668482a968588a08d8bdf32bf6f34ca5b7377b85ca0e69dcf645f91780bc833e",
+      "size": 5111,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1030472395220465131",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "button_s_01.png",
       "path": "assets/ui/button_s_01.png",
-      "sha256": "593499d18686e33ceb6727a2d0b2df369749b6d7032174e69b30ec668051edef",
-      "size": 28037,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-1755945720466835644",
+      "sha256": "5ae3c0b9df0f7c87ef2819cdb1693098301c1edf1e52e2b660942bdda8e77ee8",
+      "size": 28041,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-1755945720466835644",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "decoration_border_02.png",
       "path": "assets/ui/decoration_border_02.png",
-      "sha256": "d6791d42008beee93e5602162bf309f754aedd1b94d179b96426924cc67f41c7",
-      "size": 809,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1521203811573564315",
+      "sha256": "eb977ee516f7156851c192782d09949b3e476b5f0c35603be2b4a2e29a53e563",
+      "size": 873,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1521203811573564315",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "decoration_brush_02.png",
       "path": "assets/ui/decoration_brush_02.png",
-      "sha256": "44aff31e02c734a42a5d053385084a8609b99ac20083bbfe3485f8f25aaa7c97",
-      "size": 10814,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-9208731022093818432",
+      "sha256": "8f94945407f881292afefd05dae66b7d83bd748b4913f032779de1d3131f84da",
+      "size": 10631,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-9208731022093818432",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
@@ -24752,20 +25143,20 @@
       "path": "assets/ui/equipment_synchro_cell_base.png",
       "sha256": "520b8830748a48a65e065f571827b74bb4a2ea11de3c84f45cd944f0979aac62",
       "size": 23540,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-2007846165186072746",
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-2007846165186072746",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "equipment_synchro_chain.png",
       "path": "assets/ui/equipment_synchro_chain.png",
-      "sha256": "cddd88407810521e0ddcab1ce8b4d25f201537e45a79bac6ac53b9640d68de60",
-      "size": 8053,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-4905361599507396011",
+      "sha256": "b14bc43f2fd81d7c76ff8695376f3f76db207bd8cfb16c0b68d1a762be283417",
+      "size": 8105,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-4905361599507396011",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
@@ -24783,22 +25174,22 @@
       "category": "ui",
       "name": "frame_common_lr_slice.png",
       "path": "assets/ui/frame_common_lr_slice.png",
-      "sha256": "a9df6f5c1fa3397db1386077999773bdef3fde2e3d5683efe6a363538efe2828",
-      "size": 6799,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-1558437834582794263",
+      "sha256": "0ea794e3fd9267e5715a1aa6f8fadfa59aa9bca861c7808f0d98bcce85302101",
+      "size": 7120,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-1558437834582794263",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "frame_common_slice.png",
       "path": "assets/ui/frame_common_slice.png",
-      "sha256": "dcd4ce9994b355b44682a3b8b2e0b842c128111b413a9fcd28db3dc96da131c2",
-      "size": 6833,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:5673522489854298034",
+      "sha256": "2a12c9b39c24a55b71a398bf936875761bcc483acc36a48b6954796ff8ec433e",
+      "size": 6972,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:5673522489854298034",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
@@ -24807,339 +25198,339 @@
       "path": "assets/ui/frame_common_watercolor.png",
       "sha256": "77eaed842ee3cd96020588dd0fcf68e5fd3c22f29942c58b459fb3475ff70945",
       "size": 23237,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:6154238883829140795",
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:6154238883829140795",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "frame_decoration_rplus.png",
       "path": "assets/ui/frame_decoration_rplus.png",
-      "sha256": "313df0ae6dfd9c92627d581d9437d20c822bb0a57887de78669534546e2d2105",
-      "size": 2727,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-5109492466575252479",
+      "sha256": "d13656be9aa71c61862ac795851709139e80414b7b13574dcffa012ec0f1708e",
+      "size": 2853,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-5109492466575252479",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "frame_decoration_srplus.png",
       "path": "assets/ui/frame_decoration_srplus.png",
-      "sha256": "aca817c0a4c40cca1274e6a7e82c92c7293823aa1ac2d42c83f51a7433f3d51f",
-      "size": 2912,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:7490680618531146657",
+      "sha256": "2755653e0b02816ad73e150d561f7dd398eada328420baf7d62e72cdfeb557dc",
+      "size": 2892,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:7490680618531146657",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "frame_decoration_ssrplus.png",
       "path": "assets/ui/frame_decoration_ssrplus.png",
-      "sha256": "63edaa1740f593a9c7da8fbf697a7a8d3afa8af2c0da272bebcc0069040508c3",
-      "size": 2849,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-7720233435631094708",
+      "sha256": "b988c35db1fee99601f68544c331b0876bc810309e5a5ea538ce82831a17bd70",
+      "size": 2815,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-7720233435631094708",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "frame_decoration_urplus.png",
       "path": "assets/ui/frame_decoration_urplus.png",
-      "sha256": "51bfb222b488f53f5003e386312e935d1bc5332917f4c5ee6d05ecc8ed65b0b7",
-      "size": 2982,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:3116994086079260001",
+      "sha256": "868afb6dcd34d154af0fe8ad8224ba14602cf4fb41bcaeecfd88eb04eec84e91",
+      "size": 2726,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:3116994086079260001",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "frame_sphere_metal.png",
       "path": "assets/ui/frame_sphere_metal.png",
-      "sha256": "86bf8920d0cd42a62057915876de5173764b4f6574cf924ec48d05fb35926755",
-      "size": 1807,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-331047396052652361",
+      "sha256": "9ed815013820034286726c41b8bb99d218e050be7a4732e9565d284c78672703",
+      "size": 1809,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-331047396052652361",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "frame_sphere_watercolor.png",
       "path": "assets/ui/frame_sphere_watercolor.png",
-      "sha256": "f01d843d6ee71b4ada054663a7aeba859c792cf455c1952113baff8051c01f9f",
-      "size": 2193,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:8165959865880169226",
+      "sha256": "b8580690f23201373f402d8c0f153a5f5ab27970e3432d685d9fcd897543c575",
+      "size": 2279,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:8165959865880169226",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "gradation_01.png",
       "path": "assets/ui/gradation_01.png",
-      "sha256": "8a698b2b951831a8f1fe3b56ab806953a06e10631d9af948763747b22820c85b",
-      "size": 184,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1188499791809247278",
+      "sha256": "3c7c3adf3d1d9d280813a8668a3d912124549bfc2c3a199cc8f078c2f0cb2ebc",
+      "size": 312,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1188499791809247278",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "gradation_02.png",
       "path": "assets/ui/gradation_02.png",
-      "sha256": "462c0cbc7404f14ecb24a72d7adc32322ea9fee6319c5d8fbb0c32297ac24ae5",
-      "size": 174,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-6049132265794864434",
+      "sha256": "e71cb584da2a1bb26f5115ba5dc1dffdb5964506d3d57feb2eee8fc6fb32ae61",
+      "size": 316,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-6049132265794864434",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_battle_power_01.png",
       "path": "assets/ui/icon_battle_power_01.png",
-      "sha256": "b9d064d680b633c40d79104eafc280156e1f9d5f0b286de971eb4261538c98d8",
-      "size": 2562,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:7135929920685556753",
+      "sha256": "7f6d25089d5e718a25bb97ae531dd33fade609a10bd31c1a2cb1ae678883ac5f",
+      "size": 2710,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:7135929920685556753",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_check_03.png",
       "path": "assets/ui/icon_check_03.png",
-      "sha256": "d6fb1e55b052c3c5c67a4ff92208b087d86dc149287a1f82f03ea4ffd41c9078",
-      "size": 3805,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1366839477598422982",
+      "sha256": "2c3559eff61369d7963049fc5e0f36e44bcfe0632787c5f012a7e0ad0f9fe208",
+      "size": 3827,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1366839477598422982",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_element_0.png",
       "path": "assets/ui/icon_element_0.png",
-      "sha256": "fd3b3bf377d9f799c739e7fe1a34b7af0c23427090dd8bcdfd7812902db66a2c",
-      "size": 7236,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-4750197909748708156",
+      "sha256": "4f748ad152b824563ebc6c60582640a48e406ca70f45f3c88208fbb99b18bbea",
+      "size": 7188,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-4750197909748708156",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_element_1.png",
       "path": "assets/ui/icon_element_1.png",
-      "sha256": "03543ffa12dcb7123e823468682b7cde4755dab9662c2648960b1e05fdc97b9b",
-      "size": 8876,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-4517893915447332713",
+      "sha256": "dd062f09cca4c485a56904eddcb56576dc3f1fe14c1ea001654e847cdab57953",
+      "size": 9009,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-4517893915447332713",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_element_2.png",
       "path": "assets/ui/icon_element_2.png",
-      "sha256": "7d9a7d3f46fbeab36965b67ef8a4bf37e87aeea3458b03653c13b0534237f284",
-      "size": 8304,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:6494587104568983653",
+      "sha256": "2c08fb6f06aea43bc708310929a918247b47e63a09c07070792f6e4dc89d87d0",
+      "size": 8271,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:6494587104568983653",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_element_3.png",
       "path": "assets/ui/icon_element_3.png",
-      "sha256": "f40bd80aa97ca8ffd65c66d841da51a2d7804334ca2b143e50e1ad509a512036",
-      "size": 8140,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:3406289425470341478",
+      "sha256": "f4e76e888d1eb4483c18af281c8f00ae60034bfc2629bad0503beac9d38e3e9e",
+      "size": 8229,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:3406289425470341478",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_element_4.png",
       "path": "assets/ui/icon_element_4.png",
-      "sha256": "2da496ebaa4b96952d52a42e8033beff006433ae16c2c84cfffed98fbcb8fd68",
-      "size": 8105,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:7770442703109352895",
+      "sha256": "6363582b3990e68bcfa4548005656bfbf68b6bd6d8ded96f37ecab61ace940f3",
+      "size": 8171,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:7770442703109352895",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_element_5.png",
       "path": "assets/ui/icon_element_5.png",
-      "sha256": "11e974051b6df7ab9edc37f7586f115c1bdcc5418283c60ec6017b8716c619b2",
-      "size": 9287,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:319880964092140592",
+      "sha256": "d5dcdf2a05e7cb1d0e8b4380b46c1147594fee0f3b17577a0a732e4b54396f11",
+      "size": 9301,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:319880964092140592",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_element_6.png",
       "path": "assets/ui/icon_element_6.png",
-      "sha256": "e09e3cbee9dc605439442cc278663c26583f1dc56a0610ce01142654ebe524d2",
-      "size": 8694,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:5956740667894236500",
+      "sha256": "595394e79d4b5de83770b1bcb8f314b1762b18cfb59e3a67cd2e9cfa21ee53bf",
+      "size": 8610,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:5956740667894236500",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_fragment.png",
       "path": "assets/ui/icon_fragment.png",
-      "sha256": "ba88189c4a196337b02d50fd4df12df235a275a4c9f0bee96c4e398c6eafdb89",
-      "size": 3271,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:871785765871144079",
+      "sha256": "75625a4c6f91403bd1dd85b288847085780657becc78add3d26d1163bb3d34db",
+      "size": 3265,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:871785765871144079",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_guest.png",
       "path": "assets/ui/icon_guest.png",
-      "sha256": "cd06ec9f203c1e55aa33d0ae82e437f3a879b41b62f11af54ccacb5e2c1a59f8",
-      "size": 2998,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-8288118977695308252",
+      "sha256": "382002c5b333d8b482f522a4d6d08497bcbc6f1d4ca45bfb74e0d6eade66997e",
+      "size": 3053,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-8288118977695308252",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_job_sniper.png",
       "path": "assets/ui/icon_job_sniper.png",
-      "sha256": "0001fb0a9074319a593ee7cec9f30c1f8608e74ac617fd81999811da0016e7fe",
-      "size": 4618,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-3166586490611880527",
+      "sha256": "534dc90baa95f42898a1b04894a8eb626a405741fc435ab5871f97c3538ecfda",
+      "size": 4581,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-3166586490611880527",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_job_sorcerer.png",
       "path": "assets/ui/icon_job_sorcerer.png",
-      "sha256": "f5fe84de307e4db858f207f4449fd579dc7fd7e295b5a58260220aca5ff7010c",
-      "size": 4538,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:323846835936649364",
+      "sha256": "08a83f7302892d26409c81f9f7b21151d56991b95685715904bec8b5bf1593a6",
+      "size": 4507,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:323846835936649364",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_job_warrior.png",
       "path": "assets/ui/icon_job_warrior.png",
-      "sha256": "4b27447642b622dab1f584078982b673caca82804ca11e6a140abc7a36721e19",
-      "size": 4681,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:3315186087643974228",
+      "sha256": "809068e466b122c12158e39af7cddd396a0b7e2f1c66dfa97e936cfe24b1cb0b",
+      "size": 4571,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:3315186087643974228",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_lock.png",
       "path": "assets/ui/icon_lock.png",
-      "sha256": "2ef64d893ee6764824ae2d521335d2667b2c1daf36984c8cff60af68c648feef",
-      "size": 4389,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-6260361209761894465",
+      "sha256": "5e440c3ede8849f443fe0fde1bf1562ad6e7d4bb1726f94d10fa25a46da90347",
+      "size": 4291,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-6260361209761894465",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_lock_equipment.png",
       "path": "assets/ui/icon_lock_equipment.png",
-      "sha256": "576bc78fc323fd57af964f449beb10a0140268624068915637bdb69e6e5bbb52",
-      "size": 3858,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-6297145478823677419",
+      "sha256": "7f24e216e104fc0049c775f86792fdab3875cd21c80231d6fd1c38af5297fc27",
+      "size": 3846,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-6297145478823677419",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_monologue.png",
       "path": "assets/ui/icon_monologue.png",
-      "sha256": "1f69a48b3afe4d720cd165f304a6ed93f98ca1d147138a8747fd79cdd0e6ec93",
-      "size": 7808,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-2189472106519721800",
+      "sha256": "ee52368c4867799da564168d324528e4ba6a411ed558e836d3c4cc24560cec4c",
+      "size": 7771,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-2189472106519721800",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_playericon.png",
       "path": "assets/ui/icon_playericon.png",
-      "sha256": "3d9a3826aca65c4df113fa28860233beea7d76bf1ed24372eeea12ac3b700a4a",
-      "size": 3145,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:2537191109807717443",
+      "sha256": "7afc35c9eeddef336b73b0ba87602c34d2cfd7610347cd25bc0da26445434a01",
+      "size": 3072,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:2537191109807717443",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_plus.png",
       "path": "assets/ui/icon_plus.png",
-      "sha256": "eabcad8acfee017da49108a8ee7acf65c890d8adf9689542f70176118a504144",
-      "size": 3154,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-4744213151340944299",
+      "sha256": "aa69d0e90cbb35ae27c9a78279bad51b90c83a4b81f37ba9c3ae25081c83aafd",
+      "size": 3175,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-4744213151340944299",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_rarity_plus_star_1.png",
       "path": "assets/ui/icon_rarity_plus_star_1.png",
-      "sha256": "9998c41c3b1eefa17baba1f1d4b66f0e08e014206dfa0fd8bbd8a1ad718364f4",
-      "size": 1104,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-5077772158606538063",
+      "sha256": "6cd2acd26c5d03eff3fb096d9c933941183ca61db3703baa835a65f633bf0823",
+      "size": 1092,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-5077772158606538063",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_rarity_plus_star_2.png",
       "path": "assets/ui/icon_rarity_plus_star_2.png",
-      "sha256": "e173af9930042837723172dbbfb0ed567c52f9121dd4be5ee787389638275dfb",
-      "size": 1147,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-6907051453032484842",
+      "sha256": "be4a5a821d553e88fc9f8962a0ecb60b6316699b1e53c958754b8b593fd1dd44",
+      "size": 1185,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-6907051453032484842",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "icon_sort.png",
       "path": "assets/ui/icon_sort.png",
-      "sha256": "f6ea35ef26b062279e00eaf7ebbe4bf0fa9f196c68423160f505fbb888b97185",
-      "size": 3105,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-8379797821313696907",
+      "sha256": "fdb74ac9283cc9fc128c3c96bf54c78255b037de408f911c5f9bee7b37c0b858",
+      "size": 3146,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-8379797821313696907",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
@@ -25148,9 +25539,9 @@
       "path": "assets/ui/image_levellink.png",
       "sha256": "2e63052d4bfeaf8f008ad0ab4d82573dcb494ada4e8e9bc25f6572c33722ec59",
       "size": 180541,
-      "source_resource_key": "assets/aa/Android/9d875ebbbfd0bb3ee95c1b0c83fe7113.bundle#Sprite:-7289088003548960120",
+      "source_resource_key": "assets/aa/Android/eb0db47ec76361c8770f50b6066c62ce.bundle#Sprite:-7289088003548960120",
       "source_bundles": [
-        "9d875ebbbfd0bb3ee95c1b0c83fe7113.bundle"
+        "eb0db47ec76361c8770f50b6066c62ce.bundle"
       ]
     },
     {
@@ -25170,64 +25561,64 @@
       "path": "assets/ui/plate_character.png",
       "sha256": "ca036f33a7a148f23eda9ec812e2730e59c44136e2c6d9d9069634cc767ed402",
       "size": 21871,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:-730311382424561867",
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:-730311382424561867",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "plate_character_white_slice.png",
       "path": "assets/ui/plate_character_white_slice.png",
-      "sha256": "eaa199509319ad1870c8d880edb6d3184e7be1b88774ff4440ba96fdf84d67c3",
-      "size": 2236,
-      "source_resource_key": "assets/aa/Android/d8e6c8c3a22da3265163f34736d7d400.bundle#Sprite:9052636962010035177",
+      "sha256": "5b09816cf4b4eba5fd7f5b1b6e600f319f7446d9660ccd1c3689c87e39949269",
+      "size": 2138,
+      "source_resource_key": "assets/aa/Android/8c555fbdf20cb4f941678026e2eba641.bundle#Sprite:9052636962010035177",
       "source_bundles": [
-        "d8e6c8c3a22da3265163f34736d7d400.bundle"
+        "8c555fbdf20cb4f941678026e2eba641.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "scrollbar_background_02.png",
       "path": "assets/ui/scrollbar_background_02.png",
-      "sha256": "b92be5f70f9b0b15b9fb09f6141d2d15dc3639f2f4c2eb36c54c191cb674bb30",
-      "size": 883,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:2701630905874254935",
+      "sha256": "f9a70cf83f2743604040b4182d6904bde56a790fbec881508c73da05bd5c5b54",
+      "size": 887,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:2701630905874254935",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "scrollbar_foreground.png",
       "path": "assets/ui/scrollbar_foreground.png",
-      "sha256": "9fb9455793d3c10775278105c3356e884b960a9edfce7d5e55b24f7254075111",
-      "size": 1567,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-3722189543158228027",
+      "sha256": "296302001858281f9474bdeb89133c347745b575a1a36f67ffe35bdaa168e148",
+      "size": 2191,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-3722189543158228027",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "sliderbar_foreground.png",
       "path": "assets/ui/sliderbar_foreground.png",
-      "sha256": "83c2577468717afd20b2c2edfb03e9fae1c17a29720a7eb8b188f9a4421ad514",
+      "sha256": "d28cec2030f475e2498b285970925a5a286cd3b5346ab0bdf1d603cc16a0d717",
       "size": 1016,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:5600924631735190081",
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:5600924631735190081",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "tab_bg.png",
       "path": "assets/ui/tab_bg.png",
-      "sha256": "49d4095f75ad5ea732792542838e1bd7e8870ba7e7cc51d7d821c32aa8da001f",
-      "size": 19161,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-7675992540283874117",
+      "sha256": "9a306731ac4599ac13c0def175d94d0659f81bf2fb7ea2c31854fb5f7b594c29",
+      "size": 19163,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-7675992540283874117",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
@@ -25245,66 +25636,66 @@
       "category": "ui",
       "name": "toggle_01_off.png",
       "path": "assets/ui/toggle_01_off.png",
-      "sha256": "c5dab47ccce68afd0a352de9ad59be404f271228fc7d1427b8dd074f82cbd9ca",
-      "size": 7008,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:1688305901921842351",
+      "sha256": "55786400510771cb5730248829593ba227f15d31f49bdbda04468389e494686b",
+      "size": 7564,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:1688305901921842351",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "toggle_04_off.png",
       "path": "assets/ui/toggle_04_off.png",
-      "sha256": "e00a4c9763becb38055aa662a24c378fd35d7cea1a497d5525bbf4daa33ec11e",
-      "size": 558,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:366755172800441101",
+      "sha256": "8ca8087c65a8e9f2fa83844331c14392040a51ff88578c307c18bc624368d649",
+      "size": 527,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:366755172800441101",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "toggle_all_off.png",
       "path": "assets/ui/toggle_all_off.png",
-      "sha256": "283c3c2e20da8d4c92649057918dce905d6fbfac57ed00d48d1025fe7020a754",
-      "size": 8670,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:24656165584700625",
+      "sha256": "2cd3edcb8e63ac2abb2a841ecfb1e7aa305f39bd38788b4a4cebf0fc1d21e266",
+      "size": 8636,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:24656165584700625",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "toggle_all_on.png",
       "path": "assets/ui/toggle_all_on.png",
-      "sha256": "f6d6bed034a04c20de87e047f318b174abeea19fe8e08f70a063f58690546513",
-      "size": 8667,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-3377116646705242324",
+      "sha256": "774598d37d1b7e347c4f8c3bd41d594fce6cb8d3d3274007689d84b932449ff1",
+      "size": 8524,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-3377116646705242324",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "toggle_attribute_off.png",
       "path": "assets/ui/toggle_attribute_off.png",
-      "sha256": "7c39934fcc72f6f31bb1f57ce208e79762eacc96ecc64fca7eb7b8edc04b8b5b",
-      "size": 5142,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:4256152702172845657",
+      "sha256": "4e021497b5bc1ac46bf5e70c21d43eee003f1bec550e491417f17991e2e5259c",
+      "size": 5202,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:4256152702172845657",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     },
     {
       "category": "ui",
       "name": "toggle_attribute_on.png",
       "path": "assets/ui/toggle_attribute_on.png",
-      "sha256": "ce31f4d659406238a3fbbbd6d48846a84e6babc9c8145fdad4b56beb5eb4e9db",
-      "size": 6964,
-      "source_resource_key": "assets/aa/Android/d3793bd5f6c61503f6955aa4da534d41.bundle#Sprite:-4129292243201349199",
+      "sha256": "ce8c084e54bba9a2f5cda032668545311bfd5c77bab2192f9e9af8265c87053c",
+      "size": 6825,
+      "source_resource_key": "assets/aa/Android/731aabedccc8e3f701aeb3d2ecdabfb5.bundle#Sprite:-4129292243201349199",
       "source_bundles": [
-        "d3793bd5f6c61503f6955aa4da534d41.bundle"
+        "731aabedccc8e3f701aeb3d2ecdabfb5.bundle"
       ]
     }
   ]

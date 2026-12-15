@@ -1,0 +1,925 @@
+{
+  "active_skills": [
+    {
+      "conditions": "True",
+      "id": 142001,
+      "initial_cooldown": 0,
+      "kind": "active",
+      "levels": [
+        {
+          "blessing_item_id": 0,
+          "character_level": 1,
+          "description_key": "[ActiveSkillDescription1420011]",
+          "descriptions": {
+            "ja-JP": "「チリひとつ、残しません！」ランダムな敵3体に攻撃力×230%の物理攻撃を行う。",
+            "zh-CN": "“一点灰尘都不能放过！”莫妮卡随机对3名敌人造成攻击力×230%的物理伤害。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 1,
+          "source_memo_ja": {
+            "label": "Lv1",
+            "text": "「チリひとつ、残しません！」ランダムな敵3体に攻撃力×230%の物理攻撃を行う。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 81,
+          "description_key": "[ActiveSkillDescription1420012]",
+          "descriptions": {
+            "ja-JP": "物理攻撃のダメージが攻撃力×460%になる。",
+            "zh-CN": "造成的物理伤害提升为攻击力×460%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 2,
+          "source_memo_ja": {
+            "label": "Lv2",
+            "text": "物理攻撃のダメージが攻撃力×460%になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 161,
+          "description_key": "[ActiveSkillDescription1420013]",
+          "descriptions": {
+            "ja-JP": "さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×920%になる。",
+            "zh-CN": "在公会战・跨服公会战中造成的物理伤害提升为攻击力×920%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 3,
+          "source_memo_ja": {
+            "label": "Lv3",
+            "text": "さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×920%になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 161,
+          "description_key": "[ActiveSkillDescription1420014]",
+          "descriptions": {
+            "ja-JP": "お掃除です！を強化する。お掃除です！の対象がランダムな敵5体になる。",
+            "zh-CN": "强化扫除时间到！，技能目标增加为5名随机敌人。"
+          },
+          "equipment_rarity_flags": 128,
+          "order": 4,
+          "source_memo_ja": {
+            "label": "Ex1",
+            "text": "お掃除です！を強化する。スキル1の対象がランダムな敵5体になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 240,
+          "description_key": "[ActiveSkillDescription1420015]",
+          "descriptions": {
+            "ja-JP": "お掃除です！を強化する。物理攻撃のダメージが攻撃力×490%になる。ギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×980%になる。",
+            "zh-CN": "强化扫除时间到！，造成的物理伤害提升为攻击力×490%。在公会战・跨服公会战中造成的物理伤害提升为攻击力×980%。"
+          },
+          "equipment_rarity_flags": 512,
+          "order": 5,
+          "source_memo_ja": {
+            "label": "Ex3",
+            "text": "お掃除です！を強化する。物理攻撃のダメージが攻撃力×490%になる。ギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×980%になる。"
+          }
+        }
+      ],
+      "master_record": {
+        "ActiveSkillConditions": "True",
+        "ActiveSkillInfos": [
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 1,
+            "DescriptionKey": "[ActiveSkillDescription1420011]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 1,
+            "SubSetSkillIds": [
+              142001001
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 81,
+            "DescriptionKey": "[ActiveSkillDescription1420012]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 2,
+            "SubSetSkillIds": [
+              142001201
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 161,
+            "DescriptionKey": "[ActiveSkillDescription1420013]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 3,
+            "SubSetSkillIds": [
+              142001301
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 161,
+            "DescriptionKey": "[ActiveSkillDescription1420014]",
+            "EquipmentRarityFlags": 128,
+            "OrderNumber": 4,
+            "SubSetSkillIds": [
+              142001401
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 240,
+            "DescriptionKey": "[ActiveSkillDescription1420015]",
+            "EquipmentRarityFlags": 512,
+            "OrderNumber": 5,
+            "SubSetSkillIds": [
+              142001501
+            ]
+          }
+        ],
+        "Id": 142001,
+        "IsIgnore": null,
+        "Memo": "侍女モニカSR:Lv1 「チリひとつ、残しません！」ランダムな敵3体に攻撃力×230%の物理攻撃を行う。/ Lv2 物理攻撃のダメージが攻撃力×460%になる。/ Lv3 さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×920%になる。/ Ex1 お掃除です！を強化する。スキル1の対象がランダムな敵5体になる。/ Ex3 お掃除です！を強化する。物理攻撃のダメージが攻撃力×490%になる。ギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×980%になる。",
+        "NameKey": "[ActiveSkillName142001]",
+        "RootActiveSkillId": 142001,
+        "SkillInitCoolTime": 0,
+        "SkillMaxCoolTime": 4
+      },
+      "max_cooldown": 4,
+      "name_key": "[ActiveSkillName142001]",
+      "names": {
+        "ja-JP": "お掃除です！",
+        "zh-CN": "扫除时间到！"
+      },
+      "source_memo_ja": "侍女モニカSR:Lv1 「チリひとつ、残しません！」ランダムな敵3体に攻撃力×230%の物理攻撃を行う。/ Lv2 物理攻撃のダメージが攻撃力×460%になる。/ Lv3 さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×920%になる。/ Ex1 お掃除です！を強化する。スキル1の対象がランダムな敵5体になる。/ Ex3 お掃除です！を強化する。物理攻撃のダメージが攻撃力×490%になる。ギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×980%になる。",
+      "source_memo_sections_ja": [
+        {
+          "label": "Lv1",
+          "text": "「チリひとつ、残しません！」ランダムな敵3体に攻撃力×230%の物理攻撃を行う。"
+        },
+        {
+          "label": "Lv2",
+          "text": "物理攻撃のダメージが攻撃力×460%になる。"
+        },
+        {
+          "label": "Lv3",
+          "text": "さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×920%になる。"
+        },
+        {
+          "label": "Ex1",
+          "text": "お掃除です！を強化する。スキル1の対象がランダムな敵5体になる。"
+        },
+        {
+          "label": "Ex3",
+          "text": "お掃除です！を強化する。物理攻撃のダメージが攻撃力×490%になる。ギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×980%になる。"
+        }
+      ]
+    },
+    {
+      "conditions": "True",
+      "id": 142002,
+      "initial_cooldown": 0,
+      "kind": "active",
+      "levels": [
+        {
+          "blessing_item_id": 0,
+          "character_level": 11,
+          "description_key": "[ActiveSkillDescription1420021]",
+          "descriptions": {
+            "ja-JP": "「侍女モニカにお任せください！」ランダムな敵に4回攻撃力×270%の物理攻撃を行う。その後HP割合が低い味方3体のHPを自身の攻撃力×50%回復する。",
+            "zh-CN": "“请交给侍女莫妮卡来处理！”莫妮卡随机对敌人进行4次攻击，每次造成攻击力×270%的物理伤害。再使生命值百分比最低的3名友军恢复莫妮卡攻击力×50%的生命值。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 1,
+          "source_memo_ja": {
+            "label": "Lv1",
+            "text": "「侍女モニカにお任せください！」ランダムな敵に4回攻撃力×270%の物理攻撃を行う。その後HP割合が低い味方3体のHPを自身の攻撃力×50%回復する。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 21,
+          "description_key": "[ActiveSkillDescription1420022]",
+          "descriptions": {
+            "ja-JP": "物理攻撃のダメージが攻撃力×410%になる。",
+            "zh-CN": "造成的物理伤害提升为攻击力×410%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 2,
+          "source_memo_ja": {
+            "label": "Lv2",
+            "text": "物理攻撃のダメージが攻撃力×410%になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 101,
+          "description_key": "[ActiveSkillDescription1420023]",
+          "descriptions": {
+            "ja-JP": "物理攻撃の回数が6回になる。",
+            "zh-CN": "攻击次数增加为6次。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 3,
+          "source_memo_ja": {
+            "label": "Lv3",
+            "text": "物理攻撃の回数が6回になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 181,
+          "description_key": "[ActiveSkillDescription1420024]",
+          "descriptions": {
+            "ja-JP": "さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×820%になる。",
+            "zh-CN": "在公会战・跨服公会战中造成的物理伤害提升为攻击力×820%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 4,
+          "source_memo_ja": {
+            "label": "Lv4",
+            "text": "さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×820%になる。"
+          }
+        }
+      ],
+      "master_record": {
+        "ActiveSkillConditions": "True",
+        "ActiveSkillInfos": [
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 11,
+            "DescriptionKey": "[ActiveSkillDescription1420021]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 1,
+            "SubSetSkillIds": [
+              142002001,
+              142002002,
+              142002002,
+              142002002,
+              142002003
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 21,
+            "DescriptionKey": "[ActiveSkillDescription1420022]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 2,
+            "SubSetSkillIds": [
+              142002201,
+              142002202,
+              142002202,
+              142002202,
+              142002003
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 101,
+            "DescriptionKey": "[ActiveSkillDescription1420023]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 3,
+            "SubSetSkillIds": [
+              142002301,
+              142002302,
+              142002302,
+              142002302,
+              142002302,
+              142002302,
+              142002003
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 181,
+            "DescriptionKey": "[ActiveSkillDescription1420024]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 4,
+            "SubSetSkillIds": [
+              142002401,
+              142002402,
+              142002402,
+              142002402,
+              142002402,
+              142002402,
+              142002003
+            ]
+          }
+        ],
+        "Id": 142002,
+        "IsIgnore": null,
+        "Memo": "侍女モニカSR:Lv1 「侍女モニカにお任せください！」ランダムな敵に4回攻撃力×270%の物理攻撃を行う。その後HP割合が低い味方3体のHPを自身の攻撃力×50%回復する。/ Lv2 物理攻撃のダメージが攻撃力×410%になる。/ Lv3 物理攻撃の回数が6回になる。/ Lv4 さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×820%になる。",
+        "NameKey": "[ActiveSkillName142002]",
+        "RootActiveSkillId": 142002,
+        "SkillInitCoolTime": 0,
+        "SkillMaxCoolTime": 4
+      },
+      "max_cooldown": 4,
+      "name_key": "[ActiveSkillName142002]",
+      "names": {
+        "ja-JP": "侍女の務め",
+        "zh-CN": "侍女的职责"
+      },
+      "source_memo_ja": "侍女モニカSR:Lv1 「侍女モニカにお任せください！」ランダムな敵に4回攻撃力×270%の物理攻撃を行う。その後HP割合が低い味方3体のHPを自身の攻撃力×50%回復する。/ Lv2 物理攻撃のダメージが攻撃力×410%になる。/ Lv3 物理攻撃の回数が6回になる。/ Lv4 さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×820%になる。",
+      "source_memo_sections_ja": [
+        {
+          "label": "Lv1",
+          "text": "「侍女モニカにお任せください！」ランダムな敵に4回攻撃力×270%の物理攻撃を行う。その後HP割合が低い味方3体のHPを自身の攻撃力×50%回復する。"
+        },
+        {
+          "label": "Lv2",
+          "text": "物理攻撃のダメージが攻撃力×410%になる。"
+        },
+        {
+          "label": "Lv3",
+          "text": "物理攻撃の回数が6回になる。"
+        },
+        {
+          "label": "Lv4",
+          "text": "さらにギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×820%になる。"
+        }
+      ]
+    }
+  ],
+  "arcanas": [],
+  "character": {
+    "character_type": 2,
+    "element_type": 7,
+    "end_time_jst": "2100-12-31 23:59:59",
+    "id": 142,
+    "job_flags": 2,
+    "master_record": {
+      "ActiveSkillIds": [
+        142001,
+        142002
+      ],
+      "BaseParameterCoefficient": {
+        "Energy": 97,
+        "Health": 71,
+        "Intelligence": 84,
+        "Muscle": 84
+      },
+      "BaseParameterGrossCoefficient": 336,
+      "CharacterType": 2,
+      "ElementType": 7,
+      "EndTimeFixJST": "2100-12-31 23:59:59",
+      "Id": 142,
+      "InitialBattleParameter": {
+        "AttackPower": -3,
+        "Avoidance": 5,
+        "Critical": 0,
+        "CriticalDamageEnhance": 0,
+        "CriticalResist": 0,
+        "DamageEnhance": 0,
+        "DamageReflect": 0,
+        "DebuffHit": 0,
+        "DebuffResist": 0,
+        "Defense": 10,
+        "DefensePenetration": 0,
+        "HP": -3,
+        "Hit": 0,
+        "HpDrain": 0,
+        "MagicCriticalDamageRelax": 0,
+        "MagicDamageRelax": 0,
+        "PhysicalCriticalDamageRelax": 0,
+        "PhysicalDamageRelax": 1,
+        "Speed": 3038
+      },
+      "IsCollaborationCharacter": false,
+      "IsIgnore": null,
+      "ItemRarityFlags": 64,
+      "JobFlags": 2,
+      "Memo": "侍女モニカ",
+      "Name2Key": "[CharacterSubName142]",
+      "NameKey": "[CharacterName142]",
+      "NormalSkillId": 101,
+      "PassiveSkillIds": [
+        142003,
+        142004
+      ],
+      "RarityFlags": 8,
+      "RequireFragmentCount": 60,
+      "StartTimeFixJST": "2026-12-14 15:00:00"
+    },
+    "memo": "侍女モニカ",
+    "name_key": "[CharacterName142]",
+    "names": {
+      "ja-JP": "モニカ",
+      "zh-CN": "莫妮卡"
+    },
+    "speed": 3038,
+    "start_time_jst": "2026-12-14 15:00:00",
+    "subtitle_key": "[CharacterSubName142]",
+    "subtitles": {
+      "ja-JP": "働く妖精",
+      "zh-CN": "家务小精灵"
+    }
+  },
+  "exclusive_weapon": {
+    "equipment_id": 1421120240,
+    "exclusive_effect_id": 666,
+    "icon_id": 956,
+    "master_records": {
+      "equipment": {
+        "AdditionalParameterTotal": 232692,
+        "AfterLevelEvolutionEquipmentId": 1421120250,
+        "AfterRarityEvolutionEquipmentId": 0,
+        "BattleParameterChangeInfo": {
+          "BattleParameterType": 2,
+          "ChangeParameterType": 1,
+          "Value": 185740.0
+        },
+        "Category": 3,
+        "CompositeId": 143,
+        "EquipmentEvolutionId": 153,
+        "EquipmentExclusiveSkillDescriptionId": 111,
+        "EquipmentForgeId": 0,
+        "EquipmentLv": 240,
+        "EquipmentSetId": 14,
+        "EquippedJobFlags": 2,
+        "ExclusiveEffectId": 666,
+        "GoldRequiredToOpeningFirstSphereSlot": 34330,
+        "GoldRequiredToTraining": 34200,
+        "IconId": 956,
+        "Id": 1421120240,
+        "IsIgnore": null,
+        "Memo": "侍女モニカLR240_銃",
+        "NameKey": "[EquipmentName951]",
+        "PerformancePoint": 953210,
+        "QualityLv": 4,
+        "RarityFlags": 512,
+        "SlotType": 1
+      },
+      "exclusive_effect": {
+        "BaseParameterChangeInfoList": null,
+        "BattleParameterChangeInfoList": [
+          {
+            "BattleParameterType": 2,
+            "ChangeParameterType": 2,
+            "Value": 1800.0
+          },
+          {
+            "BattleParameterType": 7,
+            "ChangeParameterType": 2,
+            "Value": 1000.0
+          },
+          {
+            "BattleParameterType": 16,
+            "ChangeParameterType": 2,
+            "Value": 1000.0
+          }
+        ],
+        "CharacterId": 142,
+        "Id": 666,
+        "IsIgnore": null,
+        "Memo": "侍女モニカLR"
+      },
+      "skill_description": {
+        "Description1Key": "[EquipmentExclusiveSkill142Description1]",
+        "Description2Key": "[EquipmentExclusiveSkill142Description2]",
+        "Description3Key": "[EquipmentExclusiveSkill142Description3]",
+        "Id": 111,
+        "IsIgnore": null,
+        "Memo": "侍女モニカ銃"
+      }
+    },
+    "name_key": "[EquipmentName951]",
+    "names": {
+      "ja-JP": "お洗濯日和",
+      "zh-CN": "洗衣服的好天气"
+    },
+    "passive_effects": [
+      {
+        "change_parameter_type": 2,
+        "kind": "battle",
+        "parameter_code": "AttackPower",
+        "parameter_type": 2,
+        "raw_value": 1800.0,
+        "value_text": "+18%"
+      },
+      {
+        "change_parameter_type": 2,
+        "kind": "battle",
+        "parameter_code": "Critical",
+        "parameter_type": 7,
+        "raw_value": 1000.0,
+        "value_text": "+10%"
+      },
+      {
+        "change_parameter_type": 2,
+        "kind": "battle",
+        "parameter_code": "DebuffResist",
+        "parameter_type": 16,
+        "raw_value": 1000.0,
+        "value_text": "+10%"
+      }
+    ],
+    "rarity_flags": 512,
+    "skill_effects": [
+      {
+        "description_key": "[EquipmentExclusiveSkill142Description1]",
+        "descriptions": {
+          "ja-JP": "お掃除です！を強化する。お掃除です！の対象がランダムな敵5体になる。",
+          "zh-CN": "强化扫除时间到！，技能目标增加为5名随机敌人。"
+        },
+        "equipment_rarity_flags": 128,
+        "order": 1
+      },
+      {
+        "description_key": "[EquipmentExclusiveSkill142Description2]",
+        "descriptions": {
+          "ja-JP": "働く妖精を強化する。さらにギルドバトル・グランドバトルで発動した場合、働く妖精の対象が自身と自身に隣接する味方2体になる。",
+          "zh-CN": "强化家务小精灵，在公会战・跨服公会战中的技能目标增加为莫妮卡与附近的2名友军。"
+        },
+        "equipment_rarity_flags": 256,
+        "order": 2
+      },
+      {
+        "description_key": "[EquipmentExclusiveSkill142Description3]",
+        "descriptions": {
+          "ja-JP": "お掃除です！を強化する。物理攻撃のダメージが攻撃力×490%になる。ギルドバトル・グランドバトルで発動した場合、物理攻撃のダメージが攻撃力×980%になる。",
+          "zh-CN": "强化扫除时间到！，造成的物理伤害提升为攻击力×490%。在公会战・跨服公会战中造成的物理伤害提升为攻击力×980%。"
+        },
+        "equipment_rarity_flags": 512,
+        "order": 3
+      }
+    ]
+  },
+  "game": "MementoMori",
+  "localization_complete": true,
+  "missing_localization_keys": [],
+  "passive_skills": [
+    {
+      "id": 142003,
+      "kind": "passive",
+      "levels": [
+        {
+          "blessing_item_id": 0,
+          "character_level": 41,
+          "description_key": "[PassiveSkillDescription1420031]",
+          "descriptions": {
+            "ja-JP": "侍女の仕事はやることが多くて大変ですが、やりがいがあるお仕事です──バトル開始時、2ターンの間自身のスピードが10%増加する（解除不可）。",
+            "zh-CN": "侍女要打理各种生活琐事，工作虽然辛苦，但也很有成就感——战斗开始时，莫妮卡使自己增加10%速度，效果持续2回合（无法被解除）。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 1,
+          "source_memo_ja": {
+            "label": "Lv1",
+            "text": "侍女の仕事はやることが多くて大変ですが、やりがいがあるお仕事です──バトル開始時、2ターンの間自身のスピードが10%増加する（解除不可）。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 121,
+          "description_key": "[PassiveSkillDescription1420032]",
+          "descriptions": {
+            "ja-JP": "バトル開始時、さらに2ターンの間自身の命中率が50%増加する（解除不可）。",
+            "zh-CN": "战斗开始时，使自己额外增加50%命中率，效果持续2回合（无法被解除）。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 2,
+          "source_memo_ja": {
+            "label": "Lv2",
+            "text": "バトル開始時、さらに2ターンの間自身の命中率が50%増加する（解除不可）。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 201,
+          "description_key": "[PassiveSkillDescription1420033]",
+          "descriptions": {
+            "ja-JP": "スピードの増加量が30%になる。",
+            "zh-CN": "速度增幅提升为30%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 3,
+          "source_memo_ja": {
+            "label": "Lv3",
+            "text": "スピードの増加量が30%になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 240,
+          "description_key": "[PassiveSkillDescription1420034]",
+          "descriptions": {
+            "ja-JP": "働く妖精を強化する。さらにギルドバトル・グランドバトルで発動した場合、働く妖精の対象が自身と自身に隣接する味方2体になる。",
+            "zh-CN": "强化家务小精灵，在公会战・跨服公会战中的技能目标增加为莫妮卡与附近的2名友军。"
+          },
+          "equipment_rarity_flags": 256,
+          "order": 4,
+          "source_memo_ja": {
+            "label": "Ex2",
+            "text": "働く妖精を強化する。さらにギルドバトル・グランドバトルで発動した場合、働く妖精の対象が自身と自身に隣接する味方2体になる。"
+          }
+        }
+      ],
+      "master_record": {
+        "Id": 142003,
+        "IsIgnore": null,
+        "Memo": "侍女モニカSR:Lv1 侍女の仕事はやることが多くて大変ですが、やりがいがあるお仕事です──バトル開始時、2ターンの間自身のスピードが10%増加する（解除不可）。/ Lv2 バトル開始時、さらに2ターンの間自身の命中率が50%増加する（解除不可）。/ Lv3 スピードの増加量が30%になる。/ Ex2 働く妖精を強化する。さらにギルドバトル・グランドバトルで発動した場合、働く妖精の対象が自身と自身に隣接する味方2体になる。",
+        "NameKey": "[PassiveSkillName142003]",
+        "PassiveSkillInfos": [
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 41,
+            "DescriptionKey": "[PassiveSkillDescription1420031]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 1,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 28,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142003001
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 121,
+            "DescriptionKey": "[PassiveSkillDescription1420032]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 2,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 28,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142003001
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142003202
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 201,
+            "DescriptionKey": "[PassiveSkillDescription1420033]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 3,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 28,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142003301
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142003202
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 240,
+            "DescriptionKey": "[PassiveSkillDescription1420034]",
+            "EquipmentRarityFlags": 256,
+            "OrderNumber": 4,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 28,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142003401
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142003402
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 28,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142003403
+              },
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142003404
+              }
+            ]
+          }
+        ]
+      },
+      "name_key": "[PassiveSkillName142003]",
+      "names": {
+        "ja-JP": "働く妖精",
+        "zh-CN": "家务小精灵"
+      },
+      "source_memo_ja": "侍女モニカSR:Lv1 侍女の仕事はやることが多くて大変ですが、やりがいがあるお仕事です──バトル開始時、2ターンの間自身のスピードが10%増加する（解除不可）。/ Lv2 バトル開始時、さらに2ターンの間自身の命中率が50%増加する（解除不可）。/ Lv3 スピードの増加量が30%になる。/ Ex2 働く妖精を強化する。さらにギルドバトル・グランドバトルで発動した場合、働く妖精の対象が自身と自身に隣接する味方2体になる。",
+      "source_memo_sections_ja": [
+        {
+          "label": "Lv1",
+          "text": "侍女の仕事はやることが多くて大変ですが、やりがいがあるお仕事です──バトル開始時、2ターンの間自身のスピードが10%増加する（解除不可）。"
+        },
+        {
+          "label": "Lv2",
+          "text": "バトル開始時、さらに2ターンの間自身の命中率が50%増加する（解除不可）。"
+        },
+        {
+          "label": "Lv3",
+          "text": "スピードの増加量が30%になる。"
+        },
+        {
+          "label": "Ex2",
+          "text": "働く妖精を強化する。さらにギルドバトル・グランドバトルで発動した場合、働く妖精の対象が自身と自身に隣接する味方2体になる。"
+        }
+      ]
+    },
+    {
+      "id": 142004,
+      "kind": "passive",
+      "levels": [
+        {
+          "blessing_item_id": 0,
+          "character_level": 61,
+          "description_key": "[PassiveSkillDescription1420041]",
+          "descriptions": {
+            "ja-JP": "侍女として皆さんを支える。それが私の役目ですから──バトル開始時、味方編成内の属性が4種類以上の場合、自身の最大HPが20%増加する（解除不可）。",
+            "zh-CN": "“做一名称职的侍女，全力支持大家——这就是我的职责！”战斗开始时，如果队伍中包含的角色属性达4种以上，莫妮卡使自己增加20%最大生命值（无法被解除）。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 1,
+          "source_memo_ja": {
+            "label": "Lv1",
+            "text": "侍女として皆さんを支える。それが私の役目ですから──バトル開始時、味方編成内で4種類以上の属性が編成されていた場合、自身の最大HPが20%増加する（解除不可）。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 141,
+          "description_key": "[PassiveSkillDescription1420042]",
+          "descriptions": {
+            "ja-JP": "最大HPの増加量が40%になる。",
+            "zh-CN": "最大生命值增幅提升为40%。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 2,
+          "source_memo_ja": {
+            "label": "Lv2",
+            "text": "最大HPの増加量が40%になる。"
+          }
+        },
+        {
+          "blessing_item_id": 0,
+          "character_level": 221,
+          "description_key": "[PassiveSkillDescription1420043]",
+          "descriptions": {
+            "ja-JP": "バトル開始時、味方編成内の属性が4種類以上の場合、さらに自身の攻撃力が50%増加する（解除不可）。",
+            "zh-CN": "战斗开始时，如果队伍中包含的角色属性达4种以上，莫妮卡使自己额外增加50%攻击力（无法被解除）。"
+          },
+          "equipment_rarity_flags": 0,
+          "order": 3,
+          "source_memo_ja": {
+            "label": "Lv3",
+            "text": "バトル開始時、味方編成内で4種類以上の属性が編成されていた場合、さらに自身の攻撃力が50%増加する（解除不可）。"
+          }
+        }
+      ],
+      "master_record": {
+        "Id": 142004,
+        "IsIgnore": null,
+        "Memo": "侍女モニカSR:Lv1 侍女として皆さんを支える。それが私の役目ですから──バトル開始時、味方編成内で4種類以上の属性が編成されていた場合、自身の最大HPが20%増加する（解除不可）。/ Lv2 最大HPの増加量が40%になる。/ Lv3 バトル開始時、味方編成内で4種類以上の属性が編成されていた場合、さらに自身の攻撃力が50%増加する（解除不可）。",
+        "NameKey": "[PassiveSkillName142004]",
+        "PassiveSkillInfos": [
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 61,
+            "DescriptionKey": "[PassiveSkillDescription1420041]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 1,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142004001
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 141,
+            "DescriptionKey": "[PassiveSkillDescription1420042]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 2,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142004201
+              }
+            ]
+          },
+          {
+            "BlessingItemId": 0,
+            "CharacterLevel": 221,
+            "DescriptionKey": "[PassiveSkillDescription1420043]",
+            "EquipmentRarityFlags": 0,
+            "OrderNumber": 3,
+            "PassiveSubSetSkillInfos": [
+              {
+                "PassiveGroupId": 0,
+                "PassiveTrigger": 39,
+                "SkillCoolTime": 0,
+                "SkillMaxCoolTime": 10,
+                "SubSetSkillId": 142004301
+              }
+            ]
+          }
+        ]
+      },
+      "name_key": "[PassiveSkillName142004]",
+      "names": {
+        "ja-JP": "侍女の心得",
+        "zh-CN": "侍女之道"
+      },
+      "source_memo_ja": "侍女モニカSR:Lv1 侍女として皆さんを支える。それが私の役目ですから──バトル開始時、味方編成内で4種類以上の属性が編成されていた場合、自身の最大HPが20%増加する（解除不可）。/ Lv2 最大HPの増加量が40%になる。/ Lv3 バトル開始時、味方編成内で4種類以上の属性が編成されていた場合、さらに自身の攻撃力が50%増加する（解除不可）。",
+      "source_memo_sections_ja": [
+        {
+          "label": "Lv1",
+          "text": "侍女として皆さんを支える。それが私の役目ですから──バトル開始時、味方編成内で4種類以上の属性が編成されていた場合、自身の最大HPが20%増加する（解除不可）。"
+        },
+        {
+          "label": "Lv2",
+          "text": "最大HPの増加量が40%になる。"
+        },
+        {
+          "label": "Lv3",
+          "text": "バトル開始時、味方編成内で4種類以上の属性が編成されていた場合、さらに自身の攻撃力が50%増加する（解除不可）。"
+        }
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "source": {
+    "app_version": "5.4.2",
+    "asset_version": "4a8dcb9509ed1c3cdc24362253f04b3129933bfc_2",
+    "books": {
+      "ActiveSkillMB": {
+        "md5": "6d7732778dbb89575e11fa33eb428ee2",
+        "size": 881636
+      },
+      "CharacterCollectionLevelMB": {
+        "md5": "577e07a69fd1d497e733e7b8b1452feb",
+        "size": 316200
+      },
+      "CharacterCollectionMB": {
+        "md5": "b88854f5a242afa396c73fa96399f289",
+        "size": 23821
+      },
+      "CharacterMB": {
+        "md5": "4018d42334da46eb19dcb0e75389fd15",
+        "size": 103842
+      },
+      "EquipmentExclusiveEffectMB": {
+        "md5": "de62e7c4c7c003aa4a9e0ee063edaa58",
+        "size": 193761
+      },
+      "EquipmentExclusiveSkillDescriptionMB": {
+        "md5": "ba86b773ec9b5f840bbf85aa604df166",
+        "size": 26461
+      },
+      "EquipmentMB": {
+        "md5": "8bc988fffc9d190b0857a0066f83b97f",
+        "size": 13303421
+      },
+      "PassiveSkillMB": {
+        "md5": "caa28aa8f178460cc761fdffdadfa7d1",
+        "size": 1003176
+      },
+      "TextResourceJaJpMB": {
+        "md5": "db3e739f3ae47d2ece58aec3b0bd82af",
+        "size": 6321183
+      },
+      "TextResourceZhCnMB": {
+        "md5": "8d0e177962b9c4f70102d05fac4d7b99",
+        "size": 5572318
+      }
+    },
+    "generated_at": "2026-12-14T08:06:01.346000+00:00",
+    "master_version": "1797235561346"
+  }
+}
