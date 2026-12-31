@@ -20,6 +20,8 @@ from typing import Any, Iterable
 import UnityPy
 from PIL import Image
 
+import publication
+
 from asset_requests import (
     load_asset_request_registry,
     requested_asset_for_name,
@@ -739,38 +741,11 @@ def _write_repository_metadata(
 
 
 def _install_staged_repository(staging: Path, output_dir: Path) -> None:
-    output_dir.mkdir(parents=True, exist_ok=True)
-    current_assets = output_dir / "assets"
-    if current_assets.exists() and not (
-        current_assets / GENERATED_MARKER
-    ).is_file():
-        raise RuntimeError(
-            f"拒绝替换非本工具生成的目录，缺少 "
-            f"{current_assets / GENERATED_MARKER}"
-        )
-    backup = output_dir.parent / f".{output_dir.name}-assets-backup"
-    if backup.exists():
-        shutil.rmtree(backup)
-    if current_assets.exists():
-        current_assets.replace(backup)
-    try:
-        (staging / "assets").replace(current_assets)
-        for name in ("manifest.json", "latest.json"):
-            temporary = output_dir / f".{name}.tmp"
-            shutil.copyfile(staging / name, temporary)
-            temporary.replace(output_dir / name)
-    except Exception:
-        if current_assets.exists():
-            shutil.rmtree(current_assets)
-        if backup.exists():
-            backup.replace(current_assets)
-        raise
-    finally:
-        if backup.exists():
-            shutil.rmtree(backup)
+    publication.install(staging, output_dir, "assets")
 
 
 def _load_repository_manifest(output_dir: Path) -> dict[str, Any] | None:
+    publication.recover(output_dir, "assets")
     path = output_dir / "manifest.json"
     if not path.is_file():
         return None
@@ -805,42 +780,46 @@ def build_fallback_repository(
         previous = _load_repository_manifest(output_dir)
         if previous is not None and previous.get("request_group") != request_group:
             raise RuntimeError("拒绝用需求子集替换完整仓库或另一资产组的输出")
-    output_dir.mkdir(parents=True, exist_ok=True)
-    assets_dir = _prepare_assets_directory(output_dir)
-    generated_at = generated_at or datetime.now(timezone.utc)
+    output_dir.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="mmtm-extracted-icons-", dir=output_dir.parent) as temporary:
+        staging = Path(temporary)
+        _prepare_assets_directory(staging)
+        generated_at = generated_at or datetime.now(timezone.utc)
 
-    entries: list[dict[str, Any]] = []
-    for candidate in candidates:
-        size = candidate.local_file.stat().st_size
-        if size > MAX_FILE_BYTES:
-            raise RuntimeError(
-                f"关键图标过大: {candidate.name} ({size} bytes)"
+        entries: list[dict[str, Any]] = []
+        for candidate in candidates:
+            size = candidate.local_file.stat().st_size
+            if size > MAX_FILE_BYTES:
+                raise RuntimeError(
+                    f"关键图标过大: {candidate.name} ({size} bytes)"
+                )
+            relative_output = Path("assets") / candidate.category / candidate.name
+            target = staging / relative_output
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(candidate.local_file, target)
+            digest = _sha256(target)
+            entries.append(
+                {
+                    "category": candidate.category,
+                    "name": candidate.name,
+                    "path": relative_output.as_posix(),
+                    "sha256": digest,
+                    "size": size,
+                    "source_resource_key": candidate.resource_key,
+                }
             )
-        relative_output = Path("assets") / candidate.category / candidate.name
-        target = output_dir / relative_output
-        target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(candidate.local_file, target)
-        digest = _sha256(target)
-        entries.append(
-            {
-                "category": candidate.category,
-                "name": candidate.name,
-                "path": relative_output.as_posix(),
-                "sha256": digest,
-                "size": size,
-                "source_resource_key": candidate.resource_key,
-            }
-        )
 
-    return _write_repository_metadata(
-        version,
-        output_dir,
-        repository,
-        entries,
-        generated_at,
-        {"generation_mode": "complete-extraction", **({"request_group": request_group} if request_group else {})},
-        requested_keys=requested_keys,
-    )
+        manifest = _write_repository_metadata(
+            version,
+            staging,
+            repository,
+            entries,
+            generated_at,
+            {"generation_mode": "complete-extraction", **({"request_group": request_group} if request_group else {})},
+            requested_keys=requested_keys,
+        )
+        _install_staged_repository(staging, output_dir)
+        return manifest
 
 
 def build_fallback_from_package(
@@ -926,6 +905,7 @@ def sync_official_hot_update(
         and current.get("request_registry_status") == "complete"
     )
     if current.get("asset_version") == info.asset_version and registry_is_current:
+        publication.validate(output_dir, "assets")
         print(f"官方资源版本未变化: {info.asset_version}")
         return current
     if not (output_dir / "assets" / GENERATED_MARKER).is_file():

@@ -6,7 +6,6 @@ import argparse
 import hashlib
 import json
 import re
-import shutil
 import sys
 import tempfile
 from dataclasses import dataclass
@@ -15,6 +14,8 @@ from pathlib import Path
 from typing import Any, Iterable
 
 import msgpack
+
+import publication
 
 from asset_cdn import OfficialAssetInfo, download_file, get_official_asset_info
 
@@ -209,6 +210,7 @@ def load_current_master_skill_repository(
     languages: Iterable[str],
     as_of: datetime,
 ) -> dict[str, Any] | None:
+    publication.recover(output_dir, "skills")
     skills_dir = output_dir.resolve() / "skills"
     if not (skills_dir / GENERATED_MARKER).is_file():
         return None
@@ -229,31 +231,9 @@ def load_current_master_skill_repository(
         next_release = latest.get("next_release_time_jst")
         if isinstance(next_release, str) and _parse_jst(next_release) <= as_of:
             return None
-        files = manifest.get("files")
-        if not isinstance(files, list) or manifest.get("file_count") != len(files):
-            return None
-        root = output_dir.resolve()
-        for entry in files:
-            if not isinstance(entry, dict) or not isinstance(entry.get("path"), str):
-                return None
-            target = (root / entry["path"]).resolve()
-            if not target.is_relative_to(root) or not target.is_file():
-                return None
-            if target.stat().st_size != entry.get("size"):
-                return None
-            if _sha256(target) != entry.get("sha256"):
-                return None
-        latest_characters = latest.get("latest_characters")
-        if not isinstance(latest_characters, list) or not latest_characters:
-            return None
-        for character in latest_characters:
-            if not isinstance(character, dict) or not isinstance(character.get("path"), str):
-                return None
-            target = (root / character["path"]).resolve()
-            if not target.is_relative_to(root) or not target.is_file():
-                return None
+        publication.validate(output_dir.resolve(), "skills", allow_unversioned_cache=True)
         return latest
-    except (OSError, TypeError, ValueError, json.JSONDecodeError):
+    except (OSError, TypeError, ValueError, AttributeError, RuntimeError):
         return None
 
 
@@ -679,56 +659,7 @@ def _safe_id_map(rows: list[dict[str, Any]], name: str) -> dict[int, dict[str, A
 
 
 def _install_staged_skills(staging: Path, output_dir: Path) -> None:
-    output_dir.mkdir(parents=True, exist_ok=True)
-    current = output_dir / "skills"
-    marker = current / GENERATED_MARKER
-    if current.exists() and not marker.is_file():
-        raise RuntimeError(f"拒绝替换非本工具生成的目录，缺少 {marker}")
-    backup = output_dir.parent / f".{output_dir.name}-skills-backup"
-    if backup.exists():
-        backup_marker = backup / GENERATED_MARKER
-        if not backup_marker.is_file():
-            raise RuntimeError(f"拒绝清理非本工具生成的备份目录，缺少 {backup_marker}")
-        shutil.rmtree(backup)
-    if current.exists():
-        try:
-            current.replace(backup)
-        except PermissionError:
-            # Windows indexers and previewers may hold a directory handle that
-            # prevents renaming the directory while still allowing its files to
-            # be updated. The ownership marker keeps this fallback scoped to our
-            # generated tree, and stale generated files are removed explicitly.
-            staged_skills = staging / "skills"
-            staged_relative = {
-                path.relative_to(staged_skills)
-                for path in staged_skills.rglob("*")
-                if path.is_file()
-            }
-            for path in current.rglob("*"):
-                if path.is_file() and path.relative_to(current) not in staged_relative:
-                    path.unlink()
-            shutil.copytree(staged_skills, current, dirs_exist_ok=True)
-            for path in sorted(
-                (item for item in current.rglob("*") if item.is_dir()),
-                key=lambda item: len(item.parts),
-                reverse=True,
-            ):
-                try:
-                    path.rmdir()
-                except OSError:
-                    pass
-            return
-    try:
-        (staging / "skills").replace(current)
-    except Exception:
-        if current.exists():
-            shutil.rmtree(current)
-        if backup.exists():
-            backup.replace(current)
-        raise
-    finally:
-        if backup.exists():
-            shutil.rmtree(backup)
+    publication.install(staging, output_dir, "skills")
 
 
 def build_master_skill_repository(
